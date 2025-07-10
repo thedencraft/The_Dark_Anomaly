@@ -1,0 +1,28 @@
+using UnityEngine;
+
+public class PlayerCamera : MonoBehaviour
+{
+    public float _sensX, _sensY;
+    public Transform _orientation;
+    
+    float _xRotation, _yRotation;
+    void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+    void Update()
+    {
+        //Mouse Input
+        float mouseX = Input.GetAxis("Mouse X") * Time.deltaTime * _sensX;
+        float mouseY = Input.GetAxis("Mouse Y") * Time.deltaTime * _sensY;
+
+        _yRotation += mouseX;
+        _xRotation += mouseY;
+        _xRotation = Mathf.Clamp(_xRotation, -90f, 90f);
+        
+        //Cam Rotation
+        transform.rotation = Quaternion.Euler(_xRotation, _yRotation, 0f);
+        _orientation.rotation = Quaternion.Euler(0f, _yRotation, 0f);
+    }
+}
