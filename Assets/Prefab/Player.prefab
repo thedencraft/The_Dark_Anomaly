@@ -11,9 +11,10 @@ GameObject:
   - component: {fileID: 3504670245380022644}
   - component: {fileID: 6547889770044840183}
   - component: {fileID: 1395249126171435758}
-  m_Layer: 0
+  - component: {fileID: 4748053398249752591}
+  m_Layer: 7
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -77,23 +78,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _walkSpeed: 4
-  _runSpeed: 8
+  _runSpeed: 10
   _crouchSpeed: 2
-  _speed: 0
   _orientation: {fileID: 8197566782505988365}
   _groundDrag: 14
-  _jumpForce: 12
+  _staminaMultiplier: 30
+  _jumpForce: 7
   _jumpCooldown: 0.25
   _airMultiplier: 0.4
   _jumpKey: 32
   _crouchKey: 306
   _runKey: 304
   _groundCheck: {fileID: 6566988079742642540}
-  _groundDistance: 0.4
+  _groundDistance: 0.1
   _groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  _isGrounded: 0
+  Soundwave: {fileID: 8965480226315722155, guid: 18130af05e1b28947879e47e6f5aa4ef, type: 3}
+--- !u!114 &4748053398249752591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1362837261841333493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25b435ff937026640b0953061b108590, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  health: 100
+  stamina: 100
+  hunger: 100
+  thirst: 100
+  sanity: 100
+  _staminaMultiplier: 15
+  _hungerMultiplier: 0.1
+  _thirstMultiplier: 0.2
+  _sanityMultiplier: 0.15
+  _moving: 0
 --- !u!1 &2418985171181113941
 GameObject:
   m_ObjectHideFlags: 0
@@ -103,7 +126,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6566988079742642540}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -134,7 +157,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8197566782505988365}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Orientation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -168,7 +191,7 @@ GameObject:
   - component: {fileID: 8768035616997024497}
   - component: {fileID: 2783527347259712544}
   - component: {fileID: 8010435343671491775}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: PlayerModel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -275,7 +298,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8482937528496616159}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: CameraPos
   m_TagString: Untagged
   m_Icon: {fileID: 0}

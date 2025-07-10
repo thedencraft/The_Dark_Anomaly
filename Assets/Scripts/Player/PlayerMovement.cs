@@ -1,13 +1,12 @@
-using System;
 using UnityEngine;
-
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement")]
     public float _walkSpeed, _runSpeed, _crouchSpeed;
-   public float _speed;
+   private float _speed;
    public Transform _orientation;
    public float _groundDrag;
+   public float _staminaMultiplier;
    
    [Header("Jump")]
    public float _jumpForce, _jumpCooldown, _airMultiplier;
@@ -22,16 +21,21 @@ public class PlayerMovement : MonoBehaviour
    public Transform _groundCheck;
    public float _groundDistance;
    public LayerMask _groundLayer;
-   public bool _isGrounded;
+   private bool _isGrounded;
+
+   [Header("Other")] public GameObject Soundwave;
    
    float horizontalInput , verticalInput;
    Vector3 _moveDirection;
    private Rigidbody _rigidbody;
+   PlayerInfo _playerInfo;
+   
     void Start()
     {
         _canJump = true;
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
+        _playerInfo = GetComponent<PlayerInfo>();
     }
 
     private void Update()
@@ -57,9 +61,19 @@ public class PlayerMovement : MonoBehaviour
         horizontalInput = Input.GetAxisRaw("Horizontal");
         verticalInput = Input.GetAxisRaw("Vertical");
 
-        if (Input.GetKey(_crouchKey)) _speed = _crouchSpeed;
-        else if (Input.GetKey(_runKey)) _speed = _runSpeed;
-        else _speed = _walkSpeed;
+        if (Input.GetKey(_crouchKey))
+        {
+            _speed = _crouchSpeed;
+        }
+        else if (Input.GetKey(_runKey) && _playerInfo.stamina > 0 && _playerInfo._moving)
+        {
+            _speed = _runSpeed;
+            _playerInfo.stamina -= Time.deltaTime*_staminaMultiplier;
+        }
+        else
+        {
+            _speed = _walkSpeed;
+        }
 
         if (Input.GetKey(_jumpKey) && _canJump && _isGrounded)
         {
@@ -73,7 +87,18 @@ public class PlayerMovement : MonoBehaviour
     {
         //Calculating movement direction
         _moveDirection = _orientation.forward * verticalInput + _orientation.right * horizontalInput;
+        
+        _playerInfo._moving = _moveDirection != Vector3.zero;
 
+        //Creating the footstep sound for entities to "hear", to use the sound just make on collider enter and check for the tag "Sound"
+        if (_playerInfo._moving)
+        {
+            GameObject FootstepSound = Instantiate(Soundwave, transform.position, Quaternion.identity);
+            FootstepSound.name = "FootstepSound";
+            FootstepSound.GetComponent<SphereCollider>().radius = _speed / _walkSpeed * 2;
+            Destroy(FootstepSound, 2.5f);
+        }
+        
         //On ground
         if (_isGrounded) _rigidbody.AddForce(_moveDirection.normalized * (_speed * 10), ForceMode.Force);
         
