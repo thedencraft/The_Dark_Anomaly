@@ -119,6 +119,37 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &497350292
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 497350293}
+  m_Layer: 0
+  m_Name: GroundCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &497350293
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497350292}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1060486553}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &802515368
 GameObject:
   m_ObjectHideFlags: 0
@@ -420,6 +451,7 @@ Transform:
   - {fileID: 1806360352}
   - {fileID: 1364687327}
   - {fileID: 1377638417}
+  - {fileID: 497350293}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1060486554
@@ -434,21 +466,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: be7df9ba4a42dfe48a028d89ee586d5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _walkSpeed: 5
+  _walkSpeed: 4
   _runSpeed: 8
-  _crouchSpeed: 2.5
+  _crouchSpeed: 2
+  _speed: 0
   _orientation: {fileID: 1364687327}
-  _groundDrag: 5
+  _groundDrag: 14
   _jumpForce: 12
   _jumpCooldown: 0.25
   _airMultiplier: 0.4
   _jumpKey: 32
   _crouchKey: 306
   _runKey: 304
-  _playerHeight: 2
+  _groundCheck: {fileID: 497350293}
+  _groundDistance: 0.4
   _groundLayer:
     serializedVersion: 2
     m_Bits: 64
+  _isGrounded: 0
 --- !u!1 &1364687326
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,8 +792,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fabdcc25ffe3c5644968b3aef2c287ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _sensX: 400
-  _sensY: 400
+  _sensX: 800
+  _sensY: -400
   _orientation: {fileID: 1364687327}
 --- !u!114 &1641057696
 MonoBehaviour:
@@ -947,7 +982,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 73c176f402d2c2f4d929aa5da7585d17, type: 2}
+  - {fileID: 2100000, guid: 8a49e98c5be88504ab4ea5b67acb3915, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
