@@ -1,17 +1,18 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
-
 public class InventoryItem : MonoBehaviour, IPointerClickHandler
 {
-    private Image itemIcon;
+    Image itemIcon;
     public CanvasGroup canvasGroup { get; private set; }
 
-    public Item myItem;
-    public InventorySlot activeSlot;
+    public Item myItem { get; set; }
+    public InventorySlot activeSlot { get; set; }
 
-    private void Awake()
+    void Awake()
     {
         canvasGroup = GetComponent<CanvasGroup>();
         itemIcon = GetComponent<Image>();
@@ -27,7 +28,7 @@ public class InventoryItem : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (eventData.button == PointerEventData.InputButton.Left)
+        if(eventData.button == PointerEventData.InputButton.Left)
         {
             InventoryManager.Singleton.SetCarriedItem(this);
         }
