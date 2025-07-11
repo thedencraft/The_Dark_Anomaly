@@ -124,6 +124,12 @@ public class PlayerMovement : MonoBehaviour
         //Reset Y velocity
         _rigidbody.linearVelocity = new Vector3(_rigidbody.linearVelocity.x, 0, _rigidbody.linearVelocity.z);
         _rigidbody.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
+        
+        //Creating the jumping sound for entities to "hear", to use the sound just make on collider enter and check for the tag "Sound"
+        GameObject JumpSound = Instantiate(Soundwave, transform.position, Quaternion.identity);
+        JumpSound.name = "JumpSound";
+        JumpSound.GetComponent<SphereCollider>().radius = _jumpForce;
+        Destroy(JumpSound, 2.5f);
     }
 
     private void ResetJump()

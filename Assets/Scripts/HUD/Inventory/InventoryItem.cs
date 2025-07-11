@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -16,6 +17,11 @@ public class InventoryItem : MonoBehaviour, IPointerClickHandler
     {
         canvasGroup = GetComponent<CanvasGroup>();
         itemIcon = GetComponent<Image>();
+    }
+
+    private void FixedUpdate()
+    {
+        if(transform.parent != null)transform.position = transform.parent.position;
     }
 
     public void Initialize(Item item, InventorySlot parent)

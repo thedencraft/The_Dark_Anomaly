@@ -86,43 +86,41 @@ public class PlayerInfo : MonoBehaviour
     //UI Update
     public void HealthUpdate()
     {
-        if (!GameplayHUD.active) return;
         healthBar.value = health;
     }
     public void StaminaUpdate()
     {
-        if (!GameplayHUD.active) return;
         staminaBar.value = stamina;
-        if(stamina >= 100) staminaBar.interactable = false;
-        else staminaBar.interactable = true;
+        if (stamina > 80)
+        {
+            if(staminaBar.GetComponent<CanvasGroup>().alpha > 0) staminaBar.GetComponent<CanvasGroup>().alpha -= Time.deltaTime ;
+        }
+        else
+        {
+            if(staminaBar.GetComponent<CanvasGroup>().alpha < 1) staminaBar.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
+            
+        }
     }
     public void HungerUpdate()
     {
-        if (!GameplayHUD.active)
-        {
-            hungerBar.value = hunger;
-        }
+        hungerBar.value = hunger;
         hunger -= Time.deltaTime * _hungerMultiplier;
     }
     public void ThirstUpdate()
     {
-        if (GameplayHUD.active)
-        {
-            thirstBar.value = thirst;
-        }
+        thirstBar.value = thirst;
         thirst -= Time.deltaTime * _thirstMultiplier;
     }
     public void SanityUpdate()
     {
-        if (!GameplayHUD.active) return;
         sanityBar.value = sanity;
     }
 
     public void SwapInventory()
     {
-        if(InventoryHUD.active) InventoryHUD.SetActive(false);
+        if(InventoryHUD.activeSelf) InventoryHUD.SetActive(false);
         else InventoryHUD.SetActive(true);
-        if(GameplayHUD.active) GameplayHUD.SetActive(false);
+        if(GameplayHUD.activeSelf) GameplayHUD.SetActive(false);
         else GameplayHUD.SetActive(true);
         _pc._active = !_pc._active;
         Cursor.visible = !Cursor.visible;
