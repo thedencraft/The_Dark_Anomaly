@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a72fc00affbc16d4399f6ecd6034e9f2, type: 3}
+  m_Name: AlmondWater
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  name: Almond Water
+  description: Object 1, more commonly known as "Almond Water," is a naturally flavored
+    beverage commonly found within numerous levels of the backrooms. It is the most
+    abundant source of hydration and is a crucial item for avoiding critical dehydration
+    while traveling. Almond Water has a sweet almond/vanilla taste mixed with purified
+    rose water. It is found in several forms of bottled containment including plastic
+    bottles, metal cans, glass wine bottles, or even cartons.
+  food: 1
+  drink: 1
+  medicine: 1
+  amount: 10

@@ -4,6 +4,7 @@ public class PlayerCamera : MonoBehaviour
 {
     public float _sensX, _sensY;
     public Transform _orientation;
+    public bool _active = true;
     
     float _xRotation, _yRotation;
     void Start()
@@ -22,7 +23,10 @@ public class PlayerCamera : MonoBehaviour
         _xRotation = Mathf.Clamp(_xRotation, -90f, 90f);
         
         //Cam Rotation
-        transform.rotation = Quaternion.Euler(_xRotation, _yRotation, 0f);
-        _orientation.rotation = Quaternion.Euler(0f, _yRotation, 0f);
+        if(_active)
+        {
+            transform.rotation = Quaternion.Euler(_xRotation, _yRotation, 0f);
+            _orientation.rotation = Quaternion.Euler(0f, _yRotation, 0f);
+        }
     }
 }
