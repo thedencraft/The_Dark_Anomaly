@@ -9,12 +9,23 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if(eventData.button == PointerEventData.InputButton.Left)
+        if (eventData.button == PointerEventData.InputButton.Left)
         {
-            if(InventoryManager.carriedItem == null) return;
-            SetItem(InventoryManager.carriedItem);
+            if (InventoryManager.carriedItem == null)
+            {
+                // Equip actual item into hand
+                if (myItem != null)
+                {
+                    PlayerItemHolder.Singleton.Equip(myItem.myItem, this);
+                }
+            }
+            else
+            {
+                SetItem(InventoryManager.carriedItem);
+            }
         }
     }
+
 
     public void SetItem(InventoryItem item)
     {
@@ -29,4 +40,6 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
         myItem.transform.SetParent(transform);
         myItem.canvasGroup.blocksRaycasts = true;
     }
+    
+    
 }

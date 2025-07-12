@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,9 +9,10 @@ public class PlayerInfo : MonoBehaviour
     private float _noMovementTimer, _MovementTimer;
     
     [Header("HUD")]
-    public Slider healthBar, staminaBar, hungerBar, thirstBar, sanityBar;
-
-    public GameObject GameplayHUD, InventoryHUD;
+    public Slider healthBar, staminaBar, hungerBar, thirstBar, sanityBar; 
+    public GameObject[] GameplayHUD, InventoryHUD;
+    private bool inInventory;
+    
     
     [Header("Keybinds")]
     public KeyCode _InventoryKey = KeyCode.Tab;
@@ -91,7 +91,7 @@ public class PlayerInfo : MonoBehaviour
     public void StaminaUpdate()
     {
         staminaBar.value = stamina;
-        if (stamina > 80)
+        if (stamina > 90)
         {
             if(staminaBar.GetComponent<CanvasGroup>().alpha > 0) staminaBar.GetComponent<CanvasGroup>().alpha -= Time.deltaTime ;
         }
@@ -118,10 +118,30 @@ public class PlayerInfo : MonoBehaviour
 
     public void SwapInventory()
     {
-        if(InventoryHUD.activeSelf) InventoryHUD.SetActive(false);
-        else InventoryHUD.SetActive(true);
-        if(GameplayHUD.activeSelf) GameplayHUD.SetActive(false);
-        else GameplayHUD.SetActive(true);
+        if (inInventory == false)
+        {
+            foreach (GameObject hud in InventoryHUD)
+            {
+                hud.SetActive(true);
+            }
+            foreach (GameObject hud in GameplayHUD)
+            {
+                hud.SetActive(false);
+            }
+            inInventory = true;
+        }
+        else
+        {
+            foreach (GameObject hud in InventoryHUD)
+            {
+                hud.SetActive(false);
+            }
+            foreach (GameObject hud in GameplayHUD)
+            {
+                hud.SetActive(true);
+            }
+            inInventory = false;
+        }
         _pc._active = !_pc._active;
         Cursor.visible = !Cursor.visible;
         if(Cursor.lockState == CursorLockMode.Locked) Cursor.lockState = CursorLockMode.None;
