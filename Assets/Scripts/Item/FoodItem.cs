@@ -12,10 +12,15 @@ public class FoodItem : Item
 
         // Приклад — звернення до компоненту PlayerHealth
         PlayerInfo pi = user.GetComponent<PlayerInfo>();
+        
         if (pi != null)
         {
-            pi.Eat(foodAmount);
-            return destroyAfterUse;
+            if (pi.hunger < 100)
+            {
+                pi.Eat(foodAmount);
+                return destroyAfterUse;
+            }
+            else return false;
         }
         else
         {

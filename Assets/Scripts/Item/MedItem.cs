@@ -12,10 +12,15 @@ public class MedItem : Item
 
         // Приклад — звернення до компоненту PlayerHealth
         PlayerInfo pi = user.GetComponent<PlayerInfo>();
+        
         if (pi != null)
         {
-            pi.RestoreSanity(sanityAmount);
-            return destroyAfterUse;
+            if (pi.sanity < 100)
+            {
+                pi.RestoreSanity(sanityAmount);
+                return destroyAfterUse;
+            }
+            else return false;
         }
         else
         {

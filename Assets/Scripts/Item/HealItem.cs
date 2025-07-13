@@ -14,8 +14,12 @@ public class HealItem : Item
         PlayerInfo pi = user.GetComponent<PlayerInfo>();
         if (pi != null)
         {
-            pi.Regenerate(healAmount);
-            return destroyAfterUse;
+            if (pi.health < 100)
+            {
+                pi.Regenerate(healAmount);
+                return destroyAfterUse;
+            }
+            else return false;
         }
         else
         {

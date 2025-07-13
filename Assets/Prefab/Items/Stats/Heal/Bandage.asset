@@ -14,5 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   equipmentPrefab: {fileID: 9156127910848653734, guid: e30091ae77c38c2409dbb1834ddd5de9, type: 3}
+  itemName: Bandage
+  itemDescription: 
   healAmount: 20
   destroyAfterUse: 1

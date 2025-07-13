@@ -172,7 +172,7 @@ RectTransform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 5510147441640522270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2021,7 +2021,7 @@ RectTransform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3456019440488377831}
   - {fileID: 9192615938501394690}
@@ -2088,6 +2088,7 @@ MonoBehaviour:
   itemPrefab: {fileID: 1282617525261626578, guid: 954a4356add4cc840a6d35b90cfc70b5, type: 3}
   items:
   - {fileID: 11400000, guid: 762c0d340a5f4cf4399ccae23d2f8c51, type: 2}
+  - {fileID: 11400000, guid: f107392cf9912404e913e04914320d06, type: 2}
   giveItemBtn: {fileID: 7392955040431506359}
 --- !u!222 &297426253992796237
 CanvasRenderer:

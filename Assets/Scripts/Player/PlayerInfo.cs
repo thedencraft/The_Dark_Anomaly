@@ -146,5 +146,6 @@ public class PlayerInfo : MonoBehaviour
         Cursor.visible = !Cursor.visible;
         if(Cursor.lockState == CursorLockMode.Locked) Cursor.lockState = CursorLockMode.None;
         else Cursor.lockState = CursorLockMode.Locked;
+        GetComponent<PlayerItemHolder>().enabled = !GetComponent<PlayerItemHolder>().enabled;
     }
 }

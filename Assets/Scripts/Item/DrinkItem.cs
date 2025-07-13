@@ -14,8 +14,12 @@ public class DrinkItem : Item
         PlayerInfo pi = user.GetComponent<PlayerInfo>();
         if (pi != null)
         {
-            pi.Drink(drinkAmount);
-            return destroyAfterUse;
+            if (pi.thirst < 100)
+            {
+                pi.Drink(drinkAmount);
+                return destroyAfterUse;
+            }
+            else return false;
         }
         else
         {

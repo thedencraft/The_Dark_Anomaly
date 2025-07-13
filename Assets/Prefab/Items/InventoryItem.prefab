@@ -37,7 +37,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_SizeDelta: {x: 80, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1282617525261626578
 MonoBehaviour:
@@ -51,8 +51,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f26a9288f8023244d8ce7dbcbfda3aa7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  myItem: {fileID: 0}
-  activeSlot: {fileID: 0}
 --- !u!222 &8450553372631016323
 CanvasRenderer:
   m_ObjectHideFlags: 0
