@@ -5,7 +5,7 @@ public class PlayerItemHolder : MonoBehaviour
     public static PlayerItemHolder Singleton;
 
     public Transform handTransform;
-    public Item equippedItemData; // ⚠️ Use the ScriptableObject directly
+    public Item equippedItemData; // Use the ScriptableObject directly
     public GameObject visualInstance;
 
     [Header("Throwing")]
@@ -55,12 +55,12 @@ public class PlayerItemHolder : MonoBehaviour
             isChargingThrow = false;
         }
     }
-
+    
     public void Equip(Item item, InventorySlot sourceSlot)
     {
         equippedItemData = item;
         equippedFromSlot = sourceSlot;
-
+        equippedFromSlot.SetHighlight(true);
         if (visualInstance != null) Destroy(visualInstance);
 
         if (item.equipmentPrefab != null)
@@ -87,6 +87,7 @@ public class PlayerItemHolder : MonoBehaviour
         // Fully delete from inventory UI too
         if (equippedFromSlot != null)
         {
+            equippedFromSlot.SetHighlight(false);
             if (equippedFromSlot.myItem != null)
             {
                 Destroy(equippedFromSlot.myItem.gameObject); // This line actually removes it from the inventory UI

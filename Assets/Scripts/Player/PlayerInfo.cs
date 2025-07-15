@@ -1,15 +1,19 @@
 using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.HighDefinition;
 using UnityEngine.UI;
 
 public class PlayerInfo : MonoBehaviour
 {
+    
+    
     [Header("Stats")]
     public float health, stamina, hunger, thirst, sanity, _staminaMultiplier, _hungerMultiplier, _thirstMultiplier, _sanityMultiplier;
     public bool _moving;
     private float _noMovementTimer, _MovementTimer;
     
     [Header("HUD")]
-    public Slider healthBar, staminaBar, hungerBar, thirstBar, sanityBar; 
+    public Slider staminaBarLR, staminaBarRL, hungerBar, thirstBar; 
     public GameObject[] GameplayHUD, InventoryHUD;
     private bool inInventory;
     
@@ -17,11 +21,23 @@ public class PlayerInfo : MonoBehaviour
     [Header("Keybinds")]
     public KeyCode _InventoryKey = KeyCode.Tab;
 
+    [Header("Effects")]
     private PlayerCamera _pc;
+    [SerializeField] Volume volume;
+    public Vignette vignette;
+    public ColorAdjustments colorAdjustments;
 
     private void Start()
     {
         _pc = Camera.main.GetComponent<PlayerCamera>();
+        if (volume.profile.TryGet(out vignette))
+        {
+            vignette.active = true; // Make sure it's enabled
+        }
+        if (volume.profile.TryGet(out colorAdjustments))
+        {
+            colorAdjustments.active = true; // Make sure it's enabled
+        }
     }
 
     private void Update()
@@ -31,6 +47,11 @@ public class PlayerInfo : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if(health > 100) health = 100;
+        if (hunger > 100) hunger = 100;
+        if(thirst > 100) thirst = 100;
+        if(sanity > 100) sanity = 100;
+        
         StaminaUpdate();
         if (stamina < 100 && !_moving) stamina += Time.deltaTime * _staminaMultiplier;
         if(hunger > 0) HungerUpdate();
@@ -86,18 +107,19 @@ public class PlayerInfo : MonoBehaviour
     //UI Update
     public void HealthUpdate()
     {
-        healthBar.value = health;
+        vignette.color.value = new Color((100f - health) / 100f, 0f, 0f);
     }
     public void StaminaUpdate()
     {
-        staminaBar.value = stamina;
+        staminaBarLR.value = stamina;
+        staminaBarRL.value = stamina;
         if (stamina > 90)
         {
-            if(staminaBar.GetComponent<CanvasGroup>().alpha > 0) staminaBar.GetComponent<CanvasGroup>().alpha -= Time.deltaTime ;
+            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha > 0) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha -= Time.deltaTime ;
         }
         else
         {
-            if(staminaBar.GetComponent<CanvasGroup>().alpha < 1) staminaBar.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
+            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha < 0.4f) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
             
         }
     }
@@ -113,7 +135,7 @@ public class PlayerInfo : MonoBehaviour
     }
     public void SanityUpdate()
     {
-        sanityBar.value = sanity;
+        colorAdjustments.saturation.value = -100f + sanity - 5;
     }
 
     public void SwapInventory()

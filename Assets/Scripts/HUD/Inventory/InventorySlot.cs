@@ -6,6 +6,7 @@ using UnityEngine.EventSystems;
 public class InventorySlot : MonoBehaviour, IPointerClickHandler
 {
     public InventoryItem myItem { get; set; }
+    private bool big;
 
     public void OnPointerClick(PointerEventData eventData)
     {
@@ -27,6 +28,17 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
     }
 
 
+    public void SetHighlight(bool highlight)
+    {
+        if (highlight && !big)
+        {
+            transform.localScale = transform.localScale * 1.1f; // 20% bigger
+            big = true;
+        }
+        else if (big) transform.localScale = transform.localScale;
+        else transform.localScale = Vector3.one;
+    }
+    
     public void SetItem(InventoryItem item)
     {
         InventoryManager.carriedItem = null;
