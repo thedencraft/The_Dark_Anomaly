@@ -111,7 +111,7 @@ public class PlayerItemHolder : MonoBehaviour
         }
 
         GameObject thrown = Instantiate(equippedItemData.equipmentPrefab, handTransform.position, Quaternion.identity);
-
+        thrown.transform.rotation = handTransform.rotation;
         Rigidbody rb = thrown.GetComponent<Rigidbody>();
         if (rb != null)
         {
