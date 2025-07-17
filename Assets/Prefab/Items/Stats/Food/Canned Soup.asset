@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4294245938ecfee42b710ecf59e5d03c, type: 3}
   m_Name: Canned Soup
   m_EditorClassIdentifier: 
-  sprite: {fileID: 0}
-  equipmentPrefab: {fileID: 0}
+  sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  equipmentPrefab: {fileID: 9156127910848653734, guid: 9ddeacbe233f2b6469bd6e0f0d00f93c, type: 3}
   itemName: Canned Soup
   itemDescription: 
   foodAmount: 20

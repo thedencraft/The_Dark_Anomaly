@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
@@ -13,7 +14,6 @@ public class InventoryItem : MonoBehaviour, IPointerClickHandler
     void Awake()
     {
         canvasGroup = GetComponent<CanvasGroup>();
-        itemIcon = GetComponent<Image>();
     }
 
     private void FixedUpdate()
@@ -23,10 +23,16 @@ public class InventoryItem : MonoBehaviour, IPointerClickHandler
 
     public void Initialize(Item item, InventorySlot parent)
     {
+        if (item == null)
+        {
+            Debug.LogError("InventoryItem.Initialize received null Item!");
+            return;
+        }
+        itemIcon = GetComponent<Image>();
         activeSlot = parent;
         activeSlot.myItem = this;
         myItem = item;
-        itemIcon.sprite = item.sprite;
+        if (itemIcon != null) itemIcon.sprite = item.sprite;
     }
 
     public void OnPointerClick(PointerEventData eventData)

@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 157af71502b4ca74796f5fc8fa9a9b12, type: 3}
   m_Name: Almond Water
   m_EditorClassIdentifier: 
-  sprite: {fileID: 0}
-  equipmentPrefab: {fileID: 0}
+  sprite: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+  equipmentPrefab: {fileID: 842912533451926929, guid: 87afc0e54aaa83d45b37680e76e84733, type: 3}
   itemName: Almond Water
   itemDescription: 
   sanityAmount: 20
-  destroyAfterUse: 0
+  destroyAfterUse: 1

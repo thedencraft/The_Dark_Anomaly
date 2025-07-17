@@ -15,7 +15,7 @@ public class PlayerItemHolder : MonoBehaviour
     private bool isChargingThrow = false;
     private float currentCharge = 0f;
     
-    private InventorySlot equippedFromSlot; // NEW
+    private InventorySlot equippedFromSlot;
 
     void Awake()
     {

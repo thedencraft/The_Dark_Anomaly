@@ -12,6 +12,7 @@ public class InventoryManager : MonoBehaviour
 
     [SerializeField] Transform draggablesTransform;
     [SerializeField] InventoryItem itemPrefab;
+    public InventoryItem ItemPrefab => itemPrefab;
 
     [Header("Item List")]
     [SerializeField] Item[] items;
@@ -42,6 +43,21 @@ public class InventoryManager : MonoBehaviour
         carriedItem = item;
         carriedItem.canvasGroup.blocksRaycasts = false;
         item.transform.SetParent(draggablesTransform);
+    }
+    
+    public bool TryAddItem(Item item)
+    {
+        // Try to find an empty slot first
+        foreach (var slot in inventorySlots)
+        {
+            if (slot.myItem == null)
+            {
+                slot.SetItem(item);
+                return true;
+            }
+        }
+        // Inventory full
+        return false;
     }
 
     public void SpawnInventoryItem(Item item = null)

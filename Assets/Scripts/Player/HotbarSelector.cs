@@ -20,19 +20,6 @@ public class HotbarSelector : MonoBehaviour
                 SelectHotbarSlot(i);
             }
         }
-
-        // ️ Scroll wheel
-        float scroll = Input.GetAxis("Mouse ScrollWheel");
-        if (scroll != 0f)
-        {
-            if (scroll > 0) selectedIndex++;
-            else selectedIndex--;
-
-            if (selectedIndex < 0) selectedIndex = hotbarSlots.Length - 1;
-            if (selectedIndex >= hotbarSlots.Length) selectedIndex = 0;
-
-            SelectHotbarSlot(selectedIndex);
-        }
     }
 
     void SelectHotbarSlot(int index)

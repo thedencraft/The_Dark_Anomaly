@@ -15,6 +15,7 @@ public class PlayerInfo : MonoBehaviour
     [Header("HUD")]
     public Slider staminaBarLR, staminaBarRL, hungerBar, thirstBar; 
     public GameObject[] GameplayHUD, InventoryHUD;
+    public CanvasGroup HotbarHUD;
     private bool inInventory;
     
     
@@ -119,7 +120,7 @@ public class PlayerInfo : MonoBehaviour
         }
         else
         {
-            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha < 0.4f) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
+            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha < 0.5f) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
             
         }
     }
@@ -142,6 +143,8 @@ public class PlayerInfo : MonoBehaviour
     {
         if (inInventory == false)
         {
+            HotbarHUD.alpha = 1;
+            HotbarHUD.blocksRaycasts = true;
             foreach (GameObject hud in InventoryHUD)
             {
                 hud.SetActive(true);
@@ -154,6 +157,8 @@ public class PlayerInfo : MonoBehaviour
         }
         else
         {
+            HotbarHUD.alpha = 0.5f;
+            HotbarHUD.blocksRaycasts = false;
             foreach (GameObject hud in InventoryHUD)
             {
                 hud.SetActive(false);
