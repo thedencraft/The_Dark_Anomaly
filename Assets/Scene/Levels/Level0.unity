@@ -360,7 +360,7 @@ GameObject:
   - component: {fileID: 759381187}
   - component: {fileID: 759381186}
   m_Layer: 0
-  m_Name: Cube (2)
+  m_Name: Wall (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -776,7 +776,7 @@ GameObject:
   - component: {fileID: 975321851}
   - component: {fileID: 975321854}
   m_Layer: 0
-  m_Name: Cube
+  m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -951,7 +951,7 @@ GameObject:
   - component: {fileID: 1379628258}
   - component: {fileID: 1379628257}
   m_Layer: 0
-  m_Name: Cube (1)
+  m_Name: Wall (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1515,7 +1515,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549311096586236634, guid: e30091ae77c38c2409dbb1834ddd5de9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.194408
+      value: 0.374
       objectReference: {fileID: 0}
     - target: {fileID: 5549311096586236634, guid: e30091ae77c38c2409dbb1834ddd5de9, type: 3}
       propertyPath: m_LocalPosition.z

@@ -14,15 +14,20 @@ public class BreakOnImpact : MonoBehaviour
 
         if (impactForce > breakForceThreshold)
         {
-            BreakObject();
+            BreakObject(collision);
         }
     }
 
-    void BreakObject()
+    void BreakObject(Collision collision)
     {
         GameObject fractured = Instantiate(fracturedVersion, transform.position, transform.rotation);
 
-        // Copy momentum to each shard
+        // Point the water particle opposite of the collision normal
+        Vector3 impactDirection = -collision.contacts[0].normal; // direction away from the wall
+        Transform particleTransform = fractured.GetComponent<Broken>().particle.transform;
+        particleTransform.rotation = Quaternion.LookRotation(impactDirection);
+
+        // Copy momentum to shards
         Rigidbody originalRb = GetComponent<Rigidbody>();
         if (originalRb != null)
         {
@@ -38,5 +43,6 @@ public class BreakOnImpact : MonoBehaviour
 
         Destroy(gameObject);
     }
+
 
 }
