@@ -255,7 +255,7 @@ Material:
     - _ZTestGBuffer: 4
     - _ZTestTransparent: 4
     - _ZWrite: 0
-    - _fill: 0.7
+    - _fill: 0.653
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
@@ -266,10 +266,10 @@ Material:
     - _EmissiveColorLDR: {r: 0, g: 0, b: 0, a: 1}
     - _InvPrimScale: {r: 1, g: 1, b: 0, a: 0}
     - _IridescenceThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
-    - _SideColor: {r: 0.05882353, g: 0.36862746, b: 0.6117647, a: 0.8}
+    - _SideColor: {r: 0.058823504, g: 0.36862743, b: 0.6117647, a: 0.2}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _ThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
-    - _TopColor: {r: 0.05882353, g: 0.36862746, b: 0.6117647, a: 0.8}
+    - _TopColor: {r: 0.058823504, g: 0.36862743, b: 0.6117647, a: 0.2}
     - _TransmittanceColor: {r: 1, g: 1, b: 1, a: 1}
     - _UVDetailsMappingMask: {r: 1, g: 0, b: 0, a: 0}
     - _UVMappingMask: {r: 1, g: 0, b: 0, a: 0}

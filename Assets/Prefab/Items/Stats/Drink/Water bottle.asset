@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 915f50b8e24bdd84f8d40e2e044e4ecc, type: 3}
   m_Name: Water bottle
   m_EditorClassIdentifier: 
-  sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  equipmentPrefab: {fileID: 1274509280638487469, guid: 843de577164dfb44ab533d8eb72b1b95, type: 3}
+  sprite: {fileID: 21300000, guid: 8d7c24758cb2bdf47a7e2b205446f669, type: 3}
+  equipmentPrefab: {fileID: 4233039776274321028, guid: 843de577164dfb44ab533d8eb72b1b95, type: 3}
   itemName: Water Bottle
   itemDescription: 
   drinkAmount: 50
