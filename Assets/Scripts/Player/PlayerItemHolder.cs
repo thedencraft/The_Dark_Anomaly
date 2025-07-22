@@ -24,7 +24,7 @@ public class PlayerItemHolder : MonoBehaviour
 
     void Start()
     {
-        handTransform.SetParent(Camera.main.transform);
+        handTransform = Camera.main.transform.GetChild(1).transform;
     }
 
     void Update()
@@ -60,7 +60,7 @@ public class PlayerItemHolder : MonoBehaviour
     {
         equippedItemData = item;
         equippedFromSlot = sourceSlot;
-        equippedFromSlot.SetHighlight(true);
+        //equippedFromSlot.SetHighlight(true);
         if (visualInstance != null) Destroy(visualInstance);
 
         if (item.equipmentPrefab != null)
@@ -87,7 +87,7 @@ public class PlayerItemHolder : MonoBehaviour
         // Fully delete from inventory UI too
         if (equippedFromSlot != null)
         {
-            equippedFromSlot.SetHighlight(false);
+            //equippedFromSlot.SetHighlight(false);
             if (equippedFromSlot.myItem != null)
             {
                 Destroy(equippedFromSlot.myItem.gameObject); // This line actually removes it from the inventory UI

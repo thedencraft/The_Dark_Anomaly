@@ -14,8 +14,8 @@ public class InventoryManager : MonoBehaviour
     [SerializeField] InventoryItem itemPrefab;
     public InventoryItem ItemPrefab => itemPrefab;
 
-    [Header("Item List")]
-    [SerializeField] Item[] items;
+    //[Header("Item List")]
+    //[SerializeField] Item[] items;
 
     [Header("Debug")]
     [SerializeField] Button giveItemBtn;
@@ -63,8 +63,8 @@ public class InventoryManager : MonoBehaviour
     public void SpawnInventoryItem(Item item = null)
     {
         Item _item = item;
-        if(_item == null)
-        { _item = PickRandomItem(); }
+        //if(_item == null)
+        //{ _item = PickRandomItem(); }
 
         for (int i = 0; i < inventorySlots.Length; i++)
         {
@@ -77,9 +77,9 @@ public class InventoryManager : MonoBehaviour
         }
     }
 
-    Item PickRandomItem()
+    /*Item PickRandomItem()
     {
         int random = Random.Range(0, items.Length);
         return items[random];
-    }
+    }*/
 }

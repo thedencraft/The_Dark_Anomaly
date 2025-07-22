@@ -30,11 +30,9 @@ public class PlayerMovement : MonoBehaviour
    Vector3 _moveDirection;
    private Rigidbody _rigidbody;
    PlayerInfo _playerInfo;
-   CameraShake _cameraShake;
    
     void Start()
     {
-        _cameraShake = Camera.main.GetComponent<CameraShake>();
         _canJump = true;
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
@@ -72,7 +70,6 @@ public class PlayerMovement : MonoBehaviour
         {
             _speed = _runSpeed;
             _playerInfo.stamina -= Time.deltaTime * _staminaMultiplier;
-            _cameraShake.StartShake();
         }
         else
         {
@@ -84,11 +81,6 @@ public class PlayerMovement : MonoBehaviour
             _canJump = false;
             Jump();
             Invoke(nameof(ResetJump), _jumpCooldown);
-        }
-        
-        if (Input.GetKeyUp(_runKey))
-        {
-            _cameraShake.StopShake();
         }
     }
 

@@ -40,7 +40,7 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
 
         myItem = newInventoryItem;
     }
-    public void SetHighlight(bool highlight)
+    /*public void SetHighlight(bool highlight)
     {
         if (highlight && !big)
         {
@@ -49,7 +49,7 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
         }
         else if (big) transform.localScale = transform.localScale;
         else transform.localScale = Vector3.one;
-    }
+    }*/
 
     // Handle mouse clicks on the slot (e.g. equip item)
     public void OnPointerClick(PointerEventData eventData)

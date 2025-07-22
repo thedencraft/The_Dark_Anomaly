@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4294245938ecfee42b710ecf59e5d03c, type: 3}
-  m_Name: Canned Soup
+  m_Name: Baked Beans
   m_EditorClassIdentifier: 
-  sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  equipmentPrefab: {fileID: 9156127910848653734, guid: 9ddeacbe233f2b6469bd6e0f0d00f93c, type: 3}
-  itemName: Canned Soup
+  sprite: {fileID: 21300000, guid: ab66a9411b14e8a4eadae83060fd97d5, type: 3}
+  equipmentPrefab: {fileID: 5632377654545983337, guid: db5c34fa84efd664b8dd0cb874e452f1, type: 3}
+  itemName: Baked Beans
   itemDescription: 
   foodAmount: 20
-  destroyAfterUse: 0
+  destroyAfterUse: 1

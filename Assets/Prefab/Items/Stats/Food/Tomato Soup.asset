@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4294245938ecfee42b710ecf59e5d03c, type: 3}
+  m_Name: Tomato Soup
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: ab66a9411b14e8a4eadae83060fd97d5, type: 3}
+  equipmentPrefab: {fileID: 5632377654545983337, guid: 9ddeacbe233f2b6469bd6e0f0d00f93c, type: 3}
+  itemName: Tomato Soup
+  itemDescription: 
+  foodAmount: 20
+  destroyAfterUse: 1

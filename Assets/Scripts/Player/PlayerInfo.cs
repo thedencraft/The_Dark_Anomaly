@@ -13,10 +13,10 @@ public class PlayerInfo : MonoBehaviour
     private float _noMovementTimer, _MovementTimer;
     
     [Header("HUD")]
-    public Slider staminaBarLR, staminaBarRL, hungerBar, thirstBar; 
-    public GameObject[] GameplayHUD, InventoryHUD;
+    public Slider hungerBar, thirstBar; 
+    public GameObject[] InventoryHUD;
     public CanvasGroup HotbarHUD;
-    private bool inInventory;
+    public bool inInventory;
     
     
     [Header("Keybinds")]
@@ -112,17 +112,7 @@ public class PlayerInfo : MonoBehaviour
     }
     public void StaminaUpdate()
     {
-        staminaBarLR.value = stamina;
-        staminaBarRL.value = stamina;
-        if (stamina > 90)
-        {
-            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha > 0) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha -= Time.deltaTime ;
-        }
-        else
-        {
-            if(staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha < 0.5f) staminaBarLR.transform.parent.GetComponent<CanvasGroup>().alpha += Time.deltaTime ;
-            
-        }
+        vignette.intensity.value = Mathf.Lerp(0.5f, 0.3f, stamina / 100f);
     }
     public void HungerUpdate()
     {
@@ -149,10 +139,6 @@ public class PlayerInfo : MonoBehaviour
             {
                 hud.SetActive(true);
             }
-            foreach (GameObject hud in GameplayHUD)
-            {
-                hud.SetActive(false);
-            }
             inInventory = true;
         }
         else
@@ -162,10 +148,6 @@ public class PlayerInfo : MonoBehaviour
             foreach (GameObject hud in InventoryHUD)
             {
                 hud.SetActive(false);
-            }
-            foreach (GameObject hud in GameplayHUD)
-            {
-                hud.SetActive(true);
             }
             inInventory = false;
         }

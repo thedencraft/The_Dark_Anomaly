@@ -7,8 +7,23 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Cap
+    second: {fileID: 2100000, guid: d2348f0de63edde4cab8ba125c279a76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass
+    second: {fileID: 2100000, guid: adcd6af0a30859f46be8d1046d8ff636, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Liquid
     second: {fileID: 2100000, guid: 5371ba3beb6377745a0e25523a8c04d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wrap
+    second: {fileID: 2100000, guid: bdfb8f08a4e9b234384f231feae20f16, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
