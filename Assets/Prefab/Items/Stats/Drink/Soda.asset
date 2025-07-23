@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Soda
   m_EditorClassIdentifier: 
   sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  equipmentPrefab: {fileID: 1274509280638487469, guid: 843de577164dfb44ab533d8eb72b1b95, type: 3}
+  equipmentPrefab: {fileID: 1471214079863394922, guid: 826eb83d60df61945920c02940c0e6ee, type: 3}
   itemName: Soda
   itemDescription: 
   drinkAmount: 30

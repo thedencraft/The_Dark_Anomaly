@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1203961202936941020}
   - component: {fileID: 782806878241553244}
   - component: {fileID: 7781123803405240341}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PlayerLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -251,7 +251,7 @@ GameObject:
   - component: {fileID: 1426393094324274326}
   - component: {fileID: 2641958671068391105}
   - component: {fileID: 6188833438992045372}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ModelLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -547,6 +547,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 6415ea45dab48c547bdb327dbf39fee0, type: 3}
       propertyPath: m_Name
       value: Flashlight
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6415ea45dab48c547bdb327dbf39fee0, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

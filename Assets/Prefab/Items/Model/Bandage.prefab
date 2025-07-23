@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 187738724587364341}
   - component: {fileID: 7939055914482840031}
   - component: {fileID: 1843667460252136039}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Bandage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 884.3311, y: 402.75714, z: 0}
-  m_LocalScale: {x: 10, y: 10, z: 10}
+  m_LocalScale: {x: 15, y: 15, z: 15}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}

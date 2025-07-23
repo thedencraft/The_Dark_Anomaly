@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 6088951558703889181}
   - component: {fileID: 4138207140659891568}
   - component: {fileID: 8411419134926406522}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Water
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -4.0709825, y: 0.777, z: -1.160477}
-  m_LocalScale: {x: 19, y: 19, z: 19}
+  m_LocalScale: {x: 25, y: 25, z: 25}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 5004249668425026760}
@@ -166,7 +166,7 @@ GameObject:
   - component: {fileID: 5004249668425026760}
   - component: {fileID: 2204810242956293639}
   - component: {fileID: 5835401003603555792}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Cylinder.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -252,7 +252,7 @@ GameObject:
   - component: {fileID: 1493544738508625332}
   - component: {fileID: 8228637888922964009}
   - component: {fileID: 6302052578532869185}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Cylinder.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}

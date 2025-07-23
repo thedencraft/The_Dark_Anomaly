@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Diazepam
   m_EditorClassIdentifier: 
   sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  equipmentPrefab: {fileID: 9156127910848653734, guid: 31e9427ef82ccca4bb33f4ef897dfe38, type: 3}
+  equipmentPrefab: {fileID: 4046759641787960988, guid: 31e9427ef82ccca4bb33f4ef897dfe38, type: 3}
   itemName: 'Diazepam '
   itemDescription: 
   sanityAmount: 40
