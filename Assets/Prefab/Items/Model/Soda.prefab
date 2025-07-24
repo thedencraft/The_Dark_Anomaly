@@ -75,6 +75,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f137818738490c844913a29efd130f0e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 9087761920000263404}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f137818738490c844913a29efd130f0e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5102736938289762897}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f137818738490c844913a29efd130f0e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -7836819721980544873}
   m_SourcePrefab: {fileID: 100100000, guid: f137818738490c844913a29efd130f0e, type: 3}
 --- !u!1 &1471214079863394922 stripped
 GameObject:
@@ -94,3 +100,52 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemData: {fileID: 11400000, guid: 4860cb8ac7cc7594b86e1a782b6a4a9b, type: 2}
+--- !u!64 &5102736938289762897
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471214079863394922}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6168650812902891753, guid: f137818738490c844913a29efd130f0e, type: 3}
+--- !u!54 &-7836819721980544873
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471214079863394922}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
