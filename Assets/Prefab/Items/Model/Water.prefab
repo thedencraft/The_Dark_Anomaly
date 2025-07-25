@@ -340,6 +340,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 499b9f558e0d9c74fb987072282d58b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MaxWobble: 0.03
+  MaxWobble: 0.07
   WobbleSpeed: 1
   Recovery: 1

@@ -34,6 +34,41 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Pill.003
     second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.004
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.005
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.006
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.007
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.008
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill.009
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wrap
+    second: {fileID: 2100000, guid: aca27b0d425251c46af70c66c043581b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

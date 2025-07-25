@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 157af71502b4ca74796f5fc8fa9a9b12, type: 3}
   m_Name: Diazepam
   m_EditorClassIdentifier: 
-  sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  sprite: {fileID: 21300000, guid: 13ad4b1ac92b95b45ae2e7cc6e408860, type: 3}
   equipmentPrefab: {fileID: 4046759641787960988, guid: 31e9427ef82ccca4bb33f4ef897dfe38, type: 3}
   itemName: 'Diazepam '
   itemDescription: 
