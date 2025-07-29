@@ -4,9 +4,6 @@
     "m_ObjectId": "b93633b514974bb6ab1b9413f51f597c",
     "m_Properties": [
         {
-            "m_Id": "c10cf605e2e74edfbf705b2305d1f5c2"
-        },
-        {
             "m_Id": "32660e4f4caf4c0ea5cff550ec44d6b5"
         },
         {
@@ -20,9 +17,6 @@
         },
         {
             "m_Id": "37efddce0ad2435cb88be161c7aa5375"
-        },
-        {
-            "m_Id": "04023bd8c8814c05a859bc40aa7eb01e"
         },
         {
             "m_Id": "5b35d8855aa147f3970690b60e98567c"
@@ -960,34 +954,6 @@
     },
     "m_Labels": [],
     "m_Space": 3
-}
-
-{
-    "m_SGVersion": 1,
-    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
-    "m_ObjectId": "04023bd8c8814c05a859bc40aa7eb01e",
-    "m_Guid": {
-        "m_GuidSerialized": "c9de4f91-0498-41de-9b1c-e802dfe51226"
-    },
-    "m_Name": "BottomSmoothness",
-    "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "BottomSmoothness",
-    "m_DefaultReferenceName": "_BottomSmoothness",
-    "m_OverrideReferenceName": "",
-    "m_GeneratePropertyBlock": true,
-    "m_UseCustomSlotLabel": false,
-    "m_CustomSlotLabel": "",
-    "m_DismissedVersion": 0,
-    "m_Precision": 0,
-    "overrideHLSLDeclaration": false,
-    "hlslDeclarationOverride": 0,
-    "m_Hidden": false,
-    "m_Value": 0.5,
-    "m_FloatType": 0,
-    "m_RangeValues": {
-        "x": 0.0,
-        "y": 1.0
-    }
 }
 
 {
@@ -2999,9 +2965,6 @@
             "m_Id": "32660e4f4caf4c0ea5cff550ec44d6b5"
         },
         {
-            "m_Id": "c10cf605e2e74edfbf705b2305d1f5c2"
-        },
-        {
             "m_Id": "399e96cb65464563b0fc73c7971540db"
         },
         {
@@ -3012,9 +2975,6 @@
         },
         {
             "m_Id": "37efddce0ad2435cb88be161c7aa5375"
-        },
-        {
-            "m_Id": "04023bd8c8814c05a859bc40aa7eb01e"
         },
         {
             "m_Id": "e12e6a020f024229802a9c1f8c0f612a"
@@ -4357,37 +4317,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Internal.Texture2DShaderProperty",
-    "m_ObjectId": "c10cf605e2e74edfbf705b2305d1f5c2",
-    "m_Guid": {
-        "m_GuidSerialized": "0aa26a30-acbf-4502-833e-8ec81adb9fa7"
-    },
-    "m_Name": "BottomTexture",
-    "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "BottomTexture",
-    "m_DefaultReferenceName": "_BottomTexture",
-    "m_OverrideReferenceName": "",
-    "m_GeneratePropertyBlock": true,
-    "m_UseCustomSlotLabel": false,
-    "m_CustomSlotLabel": "",
-    "m_DismissedVersion": 0,
-    "m_Precision": 0,
-    "overrideHLSLDeclaration": false,
-    "hlslDeclarationOverride": 0,
-    "m_Hidden": false,
-    "m_Value": {
-        "m_SerializedTexture": "",
-        "m_Guid": ""
-    },
-    "isMainTexture": false,
-    "useTilingAndOffset": false,
-    "useTexelSize": true,
-    "m_Modifiable": true,
-    "m_DefaultType": 0
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.ComparisonNode",
     "m_ObjectId": "c1d0667deb37429484e07902bcc70855",
     "m_Group": {
@@ -4721,7 +4650,7 @@
     "m_Title": "Smoothness",
     "m_Position": {
         "x": -2409.0,
-        "y": 927.9998779296875
+        "y": 928.0
     }
 }
 
