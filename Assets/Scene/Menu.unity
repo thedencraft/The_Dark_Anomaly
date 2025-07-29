@@ -20668,17 +20668,9 @@ MonoBehaviour:
   m_Mesh: {fileID: 1693063016}
   m_VersionIndex: 15782
   m_IsSelectable: 1
-  m_SelectedFaces: a1020000
-  m_SelectedEdges:
-  - a: 2695
-    b: 2692
-  - a: 2692
-    b: 2693
-  - a: 2693
-    b: 2694
-  - a: 2694
-    b: 2695
-  m_SelectedVertices: 850a0000870a0000840a0000860a0000
+  m_SelectedFaces: 
+  m_SelectedEdges: []
+  m_SelectedVertices: 
 --- !u!4 &78329787
 Transform:
   m_ObjectHideFlags: 0
@@ -22619,8 +22611,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11246c93f007198439979499711a407f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sensitivity: 5
-  maxRotation: 5
+  sensitivity: 3
+  maxRotation: 4
   delay: 0
 --- !u!1001 &1493433919
 PrefabInstance:
