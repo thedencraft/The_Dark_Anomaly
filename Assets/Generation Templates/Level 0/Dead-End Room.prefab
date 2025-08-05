@@ -17,7 +17,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &7389670789567336905
 Transform:
@@ -125,7 +125,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &5298150009039818800
 Transform:
@@ -233,7 +233,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1681440563944330420
 Transform:
@@ -343,7 +343,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1538941742453610565
 Transform:
@@ -453,7 +453,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &4522893702735999300
 Transform:
@@ -559,7 +559,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1144973062582090204
 Transform:
@@ -626,7 +626,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &8002419101177422626
 Transform:
@@ -736,7 +736,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &2073943421919339728
 Transform:
@@ -844,7 +844,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &7493420387578866014
 Transform:
@@ -952,7 +952,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &6512563789926575407
 Transform:
@@ -1060,7 +1060,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &8007317976684117407
 Transform:
@@ -1203,6 +1203,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1264,6 +1272,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1327,6 +1343,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1388,6 +1412,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1451,6 +1483,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1512,6 +1552,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1575,6 +1623,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1636,6 +1692,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1699,6 +1763,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1760,6 +1832,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1823,6 +1903,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1884,6 +1972,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1947,6 +2043,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2008,6 +2112,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2071,6 +2183,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2132,6 +2252,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2195,6 +2323,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2256,6 +2392,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2319,6 +2463,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2380,6 +2532,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2443,6 +2603,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2504,6 +2672,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2567,6 +2743,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2629,6 +2813,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fluorescent Light (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2690,6 +2882,14 @@ PrefabInstance:
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5104063832634806610, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
