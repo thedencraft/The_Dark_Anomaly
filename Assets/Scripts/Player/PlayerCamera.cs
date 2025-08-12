@@ -10,6 +10,7 @@ public class PlayerCamera : MonoBehaviour
     Quaternion lastRotation;
     void Start()
     {
+        _orientation = GameObject.FindGameObjectWithTag("Player").transform.GetChild(1).transform;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
     }

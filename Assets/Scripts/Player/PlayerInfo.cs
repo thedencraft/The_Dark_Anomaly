@@ -30,6 +30,7 @@ public class PlayerInfo : MonoBehaviour
 
     private void Start()
     {
+        volume = GameObject.FindGameObjectWithTag("Volume").GetComponent<Volume>();
         _pc = Camera.main.GetComponent<PlayerCamera>();
         if (volume.profile.TryGet(out vignette))
         {

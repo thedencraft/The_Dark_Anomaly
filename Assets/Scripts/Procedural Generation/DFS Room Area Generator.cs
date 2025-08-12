@@ -1,8 +1,8 @@
-using UnityEngine;
 using System.Collections.Generic;
-using System.Linq;
+using UnityEngine;
+using Random = UnityEngine.Random;
 
-public class DFSRoomAreaGenerator : MonoBehaviour
+public class RoomGenerator : MonoBehaviour
 {
     public GameObject[] roomPrefabs;
     public GameObject exitRoomPrefab;
@@ -11,76 +11,121 @@ public class DFSRoomAreaGenerator : MonoBehaviour
     public int totalRooms = 100;
     public float roomSpacing = 10f;
     public int areaSize = 100;
-    public int maxDepth = 12;
     public Transform generationCenter;
 
-    private HashSet<Vector2Int> visitedPositions = new HashSet<Vector2Int>();
-    private int roomsPlaced = 0;
-    private bool exitPlaced = false;
+    private Dictionary<Vector2Int, GameObject> placedRooms = new();
+    private Queue<Vector2Int> frontier = new();
+
+    [Header("Optimization")]
+    public List<GameObject> chunks = new();
+    public Transform player;
+    public float viewDistance = 50f;
 
     void Start()
     {
-        GenerateFrom(Vector2Int.zero, 0);
+        if (!player) player = GameObject.FindGameObjectWithTag("Player")?.transform;
+
+        GenerateMap();
         PlaceBorderWalls();
     }
 
-    void GenerateFrom(Vector2Int position, int depth)
+    private void FixedUpdate()
     {
-        if (roomsPlaced >= totalRooms || visitedPositions.Contains(position))
-            return;
-
-        int halfArea = areaSize / 2;
-        if (position.x < -halfArea || position.x > halfArea || position.y < -halfArea || position.y > halfArea)
-            return;
-
-        if (depth > maxDepth) return;
-
-        visitedPositions.Add(position);
-        Vector3 spawnPos = new Vector3(position.x * roomSpacing, 0, position.y * roomSpacing) + generationCenter.position;
-
-        GameObject roomToSpawn = (!exitPlaced && roomsPlaced >= totalRooms - 1)
-            ? exitRoomPrefab
-            : roomPrefabs[Random.Range(0, roomPrefabs.Length)];
-
-        GameObject room = Instantiate(roomToSpawn, spawnPos, Quaternion.identity, generationCenter);
-        room.transform.localScale = Vector3.one;
-
-        roomsPlaced++;
-
-        Vector2Int[] directions = new Vector2Int[]
+        foreach (GameObject chunk in chunks) 
         {
-            Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right
-        };
-        directions = directions.OrderBy(d => Random.Range(0f, 1f)).ToArray();
-
-        foreach (var dir in directions)
-        {
-            GenerateFrom(position + dir, depth + 1);
+            float dist = Vector3.Distance(player.position, chunk.transform.position);
+            /*foreach (Transform child in chunk.transform)
+            {
+                child.gameObject.GetComponent<Renderer>().enabled = dist < viewDistance;
+            }*/
+            chunk.SetActive(dist < viewDistance);
         }
+    }
+
+    void GenerateMap()
+    {
+        Vector2Int start = Vector2Int.zero;
+        frontier.Enqueue(start);
+        placedRooms[start] = PlaceRoom(start, false);
+
+        while (placedRooms.Count < totalRooms && frontier.Count > 0)
+        {
+            Vector2Int current = frontier.Dequeue();
+            foreach (Vector2Int dir in GetShuffledDirections())
+            {
+                Vector2Int next = current + dir;
+
+                if (placedRooms.ContainsKey(next)) continue;
+                if (!IsWithinBounds(next)) continue;
+
+                bool isLastRoom = placedRooms.Count >= totalRooms - 1;
+                placedRooms[next] = PlaceRoom(next, isLastRoom);
+                frontier.Enqueue(next);
+
+                if (isLastRoom) return;
+            }
+        }
+    }
+
+    GameObject PlaceRoom(Vector2Int gridPos, bool isExit)
+    {
+        Vector3 worldPos = new Vector3(gridPos.x * roomSpacing, 0f, gridPos.y * roomSpacing) + generationCenter.position;
+        GameObject prefab = isExit ? exitRoomPrefab : roomPrefabs[Random.Range(0, roomPrefabs.Length)];
+        GameObject room = Instantiate(prefab, worldPos, Quaternion.identity, generationCenter);
+        chunks.Add(room);
+        return room;
+    }
+
+    bool IsWithinBounds(Vector2Int pos)
+    {
+        int half = areaSize / 2;
+        return pos.x >= -half && pos.x <= half && pos.y >= -half && pos.y <= half;
+    }
+
+    Vector2Int[] GetShuffledDirections()
+    {
+        Vector2Int[] dirs = new Vector2Int[]
+        {
+            Vector2Int.up,
+            Vector2Int.down,
+            Vector2Int.left,
+            Vector2Int.right
+        };
+        for (int i = 0; i < dirs.Length; i++)
+        {
+            Vector2Int temp = dirs[i];
+            int j = Random.Range(i, dirs.Length);
+            dirs[i] = dirs[j];
+            dirs[j] = temp;
+        }
+        return dirs;
     }
 
     void PlaceBorderWalls()
     {
-        if (visitedPositions.Count == 0) return;
+        if (placedRooms.Count == 0) return;
 
-        int minX = visitedPositions.Min(p => p.x) - 1;
-        int maxX = visitedPositions.Max(p => p.x) + 1;
-        int minY = visitedPositions.Min(p => p.y) - 1;
-        int maxY = visitedPositions.Max(p => p.y) + 1;
-
-        for (int x = minX; x <= maxX; x++)
+        int minX = int.MaxValue, maxX = int.MinValue, minY = int.MaxValue, maxY = int.MinValue;
+        foreach (var pos in placedRooms.Keys)
         {
-            for (int y = minY; y <= maxY; y++)
+            if (pos.x < minX) minX = pos.x;
+            if (pos.x > maxX) maxX = pos.x;
+            if (pos.y < minY) minY = pos.y;
+            if (pos.y > maxY) maxY = pos.y;
+        }
+
+        for (int x = minX - 1; x <= maxX + 1; x++)
+        {
+            for (int y = minY - 1; y <= maxY + 1; y++)
             {
                 Vector2Int pos = new Vector2Int(x, y);
-                bool isBorder =
-                    x == minX || x == maxX ||
-                    y == minY || y == maxY;
+                if (placedRooms.ContainsKey(pos)) continue;
 
-                if (isBorder && !visitedPositions.Contains(pos))
+                bool isEdge = x == minX - 1 || x == maxX + 1 || y == minY - 1 || y == maxY + 1;
+                if (isEdge)
                 {
-                    Vector3 spawnPos = new Vector3(pos.x * roomSpacing, 0, pos.y * roomSpacing) + generationCenter.position;
-                    Instantiate(borderWallPrefab, spawnPos, Quaternion.identity, generationCenter);
+                    Vector3 worldPos = new Vector3(pos.x * roomSpacing, 0f, pos.y * roomSpacing) + generationCenter.position;
+                    Instantiate(borderWallPrefab, worldPos, Quaternion.identity, generationCenter);
                 }
             }
         }
