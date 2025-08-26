@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Sound
   - Volume
+  - Wall
   layers:
   - Default
   - TransparentFX
