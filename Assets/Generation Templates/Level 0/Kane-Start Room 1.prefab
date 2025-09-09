@@ -16,7 +16,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &4626215922642908195
 Transform:
@@ -52,7 +52,7 @@ Transform:
   - {fileID: 5551779381697681031}
   - {fileID: 695956652462453589}
   - {fileID: 4132678084546508032}
-  - {fileID: 6440842193350991520}
+  - {fileID: 6370951992953286737}
   - {fileID: 2072786434675583577}
   - {fileID: 1032496303949125845}
   - {fileID: 22671272024736239}
@@ -135,7 +135,7 @@ MonoBehaviour:
   - light: {fileID: 2492264010044997397}
     lightmapBaketype: 2
     mixedLightingMode: 2
-  - light: {fileID: 6440842193350991522}
+  - light: {fileID: 3469540322353032942}
     lightmapBaketype: 2
     mixedLightingMode: 2
   - light: {fileID: 8397075686478918886}
@@ -174,7 +174,7 @@ MonoBehaviour:
   - {fileID: 4771086929163358540}
   - {fileID: 1797314906390479538}
   - {fileID: 2702151212940496428}
-  - {fileID: 6440842193350991521}
+  - {fileID: 1123965315162341366}
   - {fileID: 5419817363803891198}
   - {fileID: 6460170132090705778}
   - {fileID: 6315031892214435400}
@@ -240,7 +240,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &2562805975785232863
 Transform:
@@ -348,7 +348,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &4257155523354285562
 Transform:
@@ -436,7 +436,7 @@ GameObject:
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &8061705199808359582
 Transform:
@@ -556,7 +556,7 @@ GameObject:
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &4132678084546508032
 Transform:
@@ -665,7 +665,7 @@ GameObject:
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &7046241300726083110
 Transform:
@@ -782,7 +782,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &5551779381697681031
 Transform:
@@ -816,7 +816,7 @@ GameObject:
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 123
+  m_StaticEditorFlags: 6
   m_IsActive: 1
 --- !u!4 &695956652462453589
 Transform:
@@ -955,6 +955,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (3)
@@ -965,7 +969,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1059,6 +1063,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (15)
@@ -1069,7 +1077,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1163,6 +1171,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (6)
@@ -1173,7 +1185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1267,6 +1279,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (12)
@@ -1277,7 +1293,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1371,6 +1387,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (21)
@@ -1381,7 +1401,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1475,6 +1495,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (19)
@@ -1485,7 +1509,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1579,6 +1603,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (4)
@@ -1589,7 +1617,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1679,6 +1707,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (2)
@@ -1689,7 +1721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1771,6 +1803,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (14)
@@ -1781,7 +1817,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1875,6 +1911,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (8)
@@ -1885,7 +1925,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -1979,6 +2019,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (18)
@@ -1989,7 +2033,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2083,6 +2127,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (20)
@@ -2093,7 +2141,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2187,6 +2235,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (22)
@@ -2197,7 +2249,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2291,6 +2343,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (13)
@@ -2301,7 +2357,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2395,6 +2451,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (17)
@@ -2405,7 +2465,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2499,13 +2559,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (5)
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2595,6 +2659,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (1)
@@ -2605,7 +2673,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2636,19 +2704,19 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
---- !u!4 &6440842193350991520 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 74411428182011598, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
-  m_PrefabInstance: {fileID: 6440842193350991519}
-  m_PrefabAsset: {fileID: 0}
---- !u!23 &6440842193350991521 stripped
+--- !u!23 &1123965315162341366 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 6267699678152024425, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
   m_PrefabInstance: {fileID: 6440842193350991519}
   m_PrefabAsset: {fileID: 0}
---- !u!108 &6440842193350991522 stripped
+--- !u!108 &3469540322353032942 stripped
 Light:
   m_CorrespondingSourceObject: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+  m_PrefabInstance: {fileID: 6440842193350991519}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6370951992953286737 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 74411428182011598, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
   m_PrefabInstance: {fileID: 6440842193350991519}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6519629015963878257
@@ -2699,6 +2767,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (09)
@@ -2709,7 +2781,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2803,6 +2875,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (11)
@@ -2813,7 +2889,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -2907,6 +2983,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (10)
@@ -2917,7 +2997,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -3011,6 +3091,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (16)
@@ -3021,7 +3105,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping
@@ -3115,13 +3199,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 307776193848633952, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Name
       value: Fluorescent Light (7)
       objectReference: {fileID: 0}
     - target: {fileID: 4536916172212708047, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 123
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7585257301917282417, guid: dac510acce7b924458b0d01f8afc09f6, type: 3}
       propertyPath: m_Lightmapping

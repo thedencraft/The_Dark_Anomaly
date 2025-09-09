@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Random = UnityEngine.Random;
+using Unity.AI.Navigation;
 
 public class RoomGenerator : MonoBehaviour
 {
@@ -65,6 +66,7 @@ public class RoomGenerator : MonoBehaviour
                 if (isLastRoom) return;
             }
         }
+        GetComponent<NavMeshSurface>().BuildNavMesh();
     }
 
     GameObject PlaceRoom(Vector2Int gridPos, bool isExit)
@@ -100,7 +102,6 @@ public class RoomGenerator : MonoBehaviour
         }
         return dirs;
     }
-
     void PlaceBorderWalls()
     {
         if (placedRooms.Count == 0) return;
@@ -120,12 +121,26 @@ public class RoomGenerator : MonoBehaviour
             {
                 Vector2Int pos = new Vector2Int(x, y);
                 if (placedRooms.ContainsKey(pos)) continue;
-
-                bool isEdge = x == minX - 1 || x == maxX + 1 || y == minY - 1 || y == maxY + 1;
-                if (isEdge)
+                
+                if (x == minX - 1)
+                {
+                    Vector3 worldPos = new Vector3(pos.x * roomSpacing, 0f, pos.y * roomSpacing) + generationCenter.position;
+                    Instantiate(borderWallPrefab, worldPos, Quaternion.Euler(0f, 90f, 0f), generationCenter);
+                }
+                if (x == maxX + 1)
+                {
+                    Vector3 worldPos = new Vector3(pos.x * roomSpacing, 0f, pos.y * roomSpacing) + generationCenter.position;
+                    Instantiate(borderWallPrefab, worldPos, Quaternion.Euler(0f, -90f, 0f), generationCenter);
+                }
+                if (y == minY - 1)
                 {
                     Vector3 worldPos = new Vector3(pos.x * roomSpacing, 0f, pos.y * roomSpacing) + generationCenter.position;
                     Instantiate(borderWallPrefab, worldPos, Quaternion.identity, generationCenter);
+                }
+                if (y == maxY + 1)
+                {
+                    Vector3 worldPos = new Vector3(pos.x * roomSpacing, 0f, pos.y * roomSpacing) + generationCenter.position;
+                    Instantiate(borderWallPrefab, worldPos, Quaternion.Euler(0f, 180, 0f), generationCenter);
                 }
             }
         }
