@@ -10,6 +10,7 @@ public class PlayerInfo : MonoBehaviour
     [Header("Stats")]
     public float health, stamina, hunger, thirst, sanity, _staminaMultiplier, _hungerMultiplier, _thirstMultiplier, _sanityMultiplier;
     public bool _moving;
+    public bool _running;
     private float _noMovementTimer, _MovementTimer;
     
     [Header("HUD")]
@@ -55,7 +56,9 @@ public class PlayerInfo : MonoBehaviour
         if(sanity > 100) sanity = 100;
         
         StaminaUpdate();
-        if (stamina < 100 && !_moving) stamina += Time.deltaTime * _staminaMultiplier;
+        if (stamina < 100 && !_moving) stamina += Time.deltaTime * _staminaMultiplier * 2f;
+        if(_moving && stamina < 100 && !_running) stamina += Time.deltaTime * _staminaMultiplier;
+        
         if(hunger > 0) HungerUpdate();
         if(thirst > 0) ThirstUpdate(); 
         

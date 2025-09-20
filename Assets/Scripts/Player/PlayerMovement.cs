@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
@@ -24,12 +23,13 @@ public class PlayerMovement : MonoBehaviour
    public LayerMask _groundLayer;
    private bool _isGrounded;
 
-   [Header("Other")] public GameObject Soundwave;
+   [Header("Other")] public ObjectPool SoundPool;
    
    float horizontalInput , verticalInput;
    Vector3 _moveDirection;
    private Rigidbody _rigidbody;
    PlayerInfo _playerInfo;
+   private GameObject soundObject;
    
     void Start()
     {
@@ -70,10 +70,12 @@ public class PlayerMovement : MonoBehaviour
         {
             _speed = _runSpeed;
             _playerInfo.stamina -= Time.deltaTime * _staminaMultiplier;
+            _playerInfo._running = true;
         }
         else
         {
             _speed = _walkSpeed;
+            _playerInfo._running = false;
         }
 
         if (Input.GetKey(_jumpKey) && _canJump && _isGrounded)
@@ -94,10 +96,7 @@ public class PlayerMovement : MonoBehaviour
         //Creating the footstep sound for entities to "hear", to use the sound just make on collider enter and check for the tag "Sound"
         if (_playerInfo._moving)
         {
-            GameObject FootstepSound = Instantiate(Soundwave, transform.position, Quaternion.identity);
-            FootstepSound.name = "FootstepSound";
-            FootstepSound.GetComponent<SphereCollider>().radius = _speed / _walkSpeed * 2;
-            Destroy(FootstepSound, 2.5f);
+            CreateSound("FootstepSound");
         }
         
         //On ground
@@ -119,6 +118,15 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    private void CreateSound(string _name)
+    {
+        GameObject soundObject = SoundPool.Pool.Get();
+        soundObject.transform.position = transform.position;
+        soundObject.name = _name;
+        soundObject.GetComponent<SphereCollider>().radius = _speed / _walkSpeed * 2;
+        StartCoroutine(ReturnAfter(2.5f, soundObject));
+    }
+
 
     private void Jump()
     {
@@ -127,14 +135,17 @@ public class PlayerMovement : MonoBehaviour
         _rigidbody.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
         
         //Creating the jumping sound for entities to "hear", to use the sound just make on collider enter and check for the tag "Sound"
-        GameObject JumpSound = Instantiate(Soundwave, transform.position, Quaternion.identity);
-        JumpSound.name = "JumpSound";
-        JumpSound.GetComponent<SphereCollider>().radius = _jumpForce;
-        Destroy(JumpSound, 2.5f);
+        CreateSound("JumpSound");
     }
 
     private void ResetJump()
     {
         _canJump = true;
+    }
+    
+    private System.Collections.IEnumerator ReturnAfter(float delay, GameObject obj)
+    {
+        yield return new WaitForSeconds(delay);
+        SoundPool.Pool.Release(obj); // release back to pool
     }
 }

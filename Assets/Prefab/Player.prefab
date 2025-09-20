@@ -280,7 +280,7 @@ MonoBehaviour:
   _groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  Soundwave: {fileID: 8965480226315722155, guid: 18130af05e1b28947879e47e6f5aa4ef, type: 3}
+  SoundPool: {fileID: 0}
 --- !u!114 &4748053398249752591
 MonoBehaviour:
   m_ObjectHideFlags: 0

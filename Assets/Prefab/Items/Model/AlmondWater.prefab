@@ -201,3 +201,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   breakForceThreshold: 5
   fracturedVersion: {fileID: 2047238256218573123, guid: 10eedfce41c770544b3d92b0f910715a, type: 3}
+  Sound: {fileID: 8965480226315722155, guid: 18130af05e1b28947879e47e6f5aa4ef, type: 3}
+  soundVolume: 2

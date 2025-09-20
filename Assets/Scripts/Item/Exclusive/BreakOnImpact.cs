@@ -4,6 +4,8 @@ public class BreakOnImpact : MonoBehaviour
 {
     public float breakForceThreshold = 10f;
     public GameObject fracturedVersion;
+    [SerializeField] GameObject Sound;
+    [SerializeField] float soundVolume;
 
     void OnCollisionEnter(Collision collision)
     {
@@ -14,6 +16,9 @@ public class BreakOnImpact : MonoBehaviour
 
         if (impactForce > breakForceThreshold)
         {
+            GameObject sound = Instantiate(Sound, transform.position, Quaternion.identity);
+            sound.GetComponent<SphereCollider>().radius = soundVolume;
+            sound.transform.name = this.transform.name;
             Debug.Log(this.transform.name + "Broke");
             BreakObject(collision);
         }

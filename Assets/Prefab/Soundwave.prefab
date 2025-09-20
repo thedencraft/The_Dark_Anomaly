@@ -10,9 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 2337979363797806274}
   - component: {fileID: 4454994868902099758}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Soundwave
-  m_TagString: Untagged
+  m_TagString: Sound
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
