@@ -37,6 +37,7 @@ public class PlayerMovement : MonoBehaviour
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
         _playerInfo = GetComponent<PlayerInfo>();
+        SoundPool = GameObject.FindGameObjectWithTag("SoundPool").GetComponent<ObjectPool>();
     }
 
     private void Update()
