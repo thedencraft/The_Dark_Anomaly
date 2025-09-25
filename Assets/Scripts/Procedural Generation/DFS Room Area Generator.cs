@@ -1,88 +1,179 @@
-using UnityEngine;
+using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
+using Unity.AI.Navigation;
+using UnityEngine;
 
-public class DFSRoomAreaGenerator : MonoBehaviour
+/// <summary>
+/// Backrooms Generator:
+/// - Infinite streaming
+/// - Room pooling
+/// - Multiple prefabs
+/// - Exactly 1 escape room guaranteed
+/// </summary>
+public class BackroomsGenerator : MonoBehaviour
 {
-    public GameObject[] roomPrefabs;
-    public GameObject exitRoomPrefab;
-    public GameObject borderWallPrefab;
+    [Header("Prefabs")]
+    public GameObject[] normalRoomPrefabs;
+    public GameObject escapeRoomPrefab;
 
-    public int totalRooms = 100;
-    public float roomSpacing = 10f;
-    public int areaSize = 100;
-    public int maxDepth = 12;
-    public Transform generationCenter;
+    [Header("References")]
+    public GameObject[] players;
 
-    private HashSet<Vector2Int> visitedPositions = new HashSet<Vector2Int>();
-    private int roomsPlaced = 0;
-    private bool exitPlaced = false;
+    [Header("World Settings")]
+    public int viewRadius = 12;
+    public int poolSize = 400;
+    public float roomSize = 10f;
+    public int seed = 0;
+    public bool useRandomSeed = true;
+
+    [Header("Escape Room Settings")]
+    public Vector2Int? forcedEscapeRoomPos = null; // leave null = auto-random
+    public int escapeRoomDistance = 50; // how far from origin the escape room is
+
+    // Internal
+    private Dictionary<Vector2Int, GameObject> activeRooms = new();
+    private Queue<GameObject> roomPool = new();
+    private Vector2Int playerGridPos;
+    private System.Random rng;
+
+    private bool escapeRoomSpawned = false;
+    private Vector2Int escapeRoomPos;
 
     void Start()
     {
-        GenerateFrom(Vector2Int.zero, 0);
-        PlaceBorderWalls();
+        players = GameObject.FindGameObjectsWithTag("Player");
+        
+        // Init seed
+        if (useRandomSeed) seed = UnityEngine.Random.Range(int.MinValue, int.MaxValue);
+        rng = new System.Random(seed);
+        Debug.Log("seed: " + seed);
+
+        // Decide escape room position once (deterministic)
+        if (forcedEscapeRoomPos.HasValue)
+        {
+            escapeRoomPos = forcedEscapeRoomPos.Value;
+        }
+        else
+        {
+            // Pick a random direction, push it far away
+            Vector2Int dir = new Vector2Int(rng.Next(-1, 2), rng.Next(-1, 2));
+            if (dir == Vector2Int.zero) dir = Vector2Int.right;
+            escapeRoomPos = dir * escapeRoomDistance;
+        }
+        Debug.Log("Escape room will be at " + escapeRoomPos);
+
+        // Preload pool with random normal prefabs
+        for (int i = 0; i < poolSize; i++)
+        {
+            var prefab = normalRoomPrefabs[rng.Next(normalRoomPrefabs.Length)];
+            var obj = Instantiate(prefab);
+            obj.SetActive(false);
+            roomPool.Enqueue(obj);
+        }
+
+        // Initial load
+        UpdateWorld(true);
     }
 
-    void GenerateFrom(Vector2Int position, int depth)
+    void Update()
     {
-        if (roomsPlaced >= totalRooms || visitedPositions.Contains(position))
-            return;
-
-        int halfArea = areaSize / 2;
-        if (position.x < -halfArea || position.x > halfArea || position.y < -halfArea || position.y > halfArea)
-            return;
-
-        if (depth > maxDepth) return;
-
-        visitedPositions.Add(position);
-        Vector3 spawnPos = new Vector3(position.x * roomSpacing, 0, position.y * roomSpacing) + generationCenter.position;
-
-        GameObject roomToSpawn = (!exitPlaced && roomsPlaced >= totalRooms - 1)
-            ? exitRoomPrefab
-            : roomPrefabs[Random.Range(0, roomPrefabs.Length)];
-
-        GameObject room = Instantiate(roomToSpawn, spawnPos, Quaternion.identity, generationCenter);
-        room.transform.localScale = Vector3.one;
-
-        roomsPlaced++;
-
-        Vector2Int[] directions = new Vector2Int[]
+        foreach (GameObject player in players)
         {
-            Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right
-        };
-        directions = directions.OrderBy(d => Random.Range(0f, 1f)).ToArray();
-
-        foreach (var dir in directions)
-        {
-            GenerateFrom(position + dir, depth + 1);
+            Vector2 playerPos2D = new Vector2(player.transform.position.x, player.transform.position.z);
+            Vector2Int newGridPos = Vector2Int.RoundToInt(playerPos2D / roomSize);
+            if (newGridPos != playerGridPos)
+            {
+                playerGridPos = newGridPos;
+                UpdateWorld();
+            }
         }
     }
 
-    void PlaceBorderWalls()
+    void UpdateWorld(bool instant = false)
     {
-        if (visitedPositions.Count == 0) return;
+        HashSet<Vector2Int> neededCoords = new();
 
-        int minX = visitedPositions.Min(p => p.x) - 1;
-        int maxX = visitedPositions.Max(p => p.x) + 1;
-        int minY = visitedPositions.Min(p => p.y) - 1;
-        int maxY = visitedPositions.Max(p => p.y) + 1;
-
-        for (int x = minX; x <= maxX; x++)
+        // Collect which coords are needed
+        for (int x = -viewRadius; x <= viewRadius; x++)
         {
-            for (int y = minY; y <= maxY; y++)
+            for (int y = -viewRadius; y <= viewRadius; y++)
             {
-                Vector2Int pos = new Vector2Int(x, y);
-                bool isBorder =
-                    x == minX || x == maxX ||
-                    y == minY || y == maxY;
+                Vector2Int coord = new Vector2Int(playerGridPos.x + x, playerGridPos.y + y);
+                neededCoords.Add(coord);
 
-                if (isBorder && !visitedPositions.Contains(pos))
+                if (!activeRooms.ContainsKey(coord))
                 {
-                    Vector3 spawnPos = new Vector3(pos.x * roomSpacing, 0, pos.y * roomSpacing) + generationCenter.position;
-                    Instantiate(borderWallPrefab, spawnPos, Quaternion.identity, generationCenter);
+                    if (instant)
+                        SpawnRoom(coord);
+                    else
+                        StartCoroutine(SpawnRoomAsync(coord)); // spread load
                 }
             }
+        }
+
+        // Remove unneeded rooms
+        List<Vector2Int> toRemove = new();
+        foreach (var kvp in activeRooms)
+        {
+            if (!neededCoords.Contains(kvp.Key))
+            {
+                DespawnRoom(kvp.Key);
+                toRemove.Add(kvp.Key);
+            }
+        }
+        foreach (var r in toRemove) activeRooms.Remove(r);
+        GetComponent<NavMeshSurface>().BuildNavMesh();
+    }
+
+    IEnumerator SpawnRoomAsync(Vector2Int coord)
+    {
+        SpawnRoom(coord);
+        yield return null; // wait one frame before next
+    }
+
+    void SpawnRoom(Vector2Int coord)
+    {
+        GameObject obj;
+
+        // Spawn escape room at its forced location
+        if (!escapeRoomSpawned && coord == escapeRoomPos)
+        {
+            obj = Instantiate(escapeRoomPrefab);
+            escapeRoomSpawned = true;
+            Debug.Log("Escape room spawned at " + coord);
+        }
+        else
+        {
+            if (roomPool.Count > 0)
+            {
+                obj = roomPool.Dequeue();
+            }
+            else
+            {
+                // Emergency expand pool
+                var prefab = normalRoomPrefabs[rng.Next(normalRoomPrefabs.Length)];
+                obj = Instantiate(prefab);
+            }
+        }
+
+        obj.transform.position = new Vector3(coord.x * roomSize, 0, coord.y * roomSize);
+        obj.SetActive(true);
+
+        activeRooms[coord] = obj;
+    }
+
+    void DespawnRoom(Vector2Int coord)
+    {
+        if (activeRooms.TryGetValue(coord, out GameObject obj))
+        {
+            if (coord == escapeRoomPos)
+            {
+                // never despawn escape room once found
+                return;
+            }
+
+            obj.SetActive(false);
+            roomPool.Enqueue(obj);
         }
     }
 }

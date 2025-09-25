@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - Sound
+  - Volume
+  - Wall
+  - Room
+  - SoundPool
   layers:
   - Default
   - TransparentFX
