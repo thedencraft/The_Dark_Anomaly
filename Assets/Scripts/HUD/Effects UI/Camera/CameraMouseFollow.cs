@@ -31,12 +31,21 @@ public class CameraMouseFollow : MonoBehaviour
             float rotationX = -mouseY * maxRotation;
             float rotationY = mouseX * maxRotation;
 
-            Vector3 targetRotation = new Vector3(initialRotation.x + rotationX, initialRotation.y + rotationY, initialRotation.z);
-            transform.localRotation = Quaternion.Lerp(transform.localRotation, Quaternion.Euler(targetRotation), Time.deltaTime * sensitivity);
+            Vector3 targetRotation = new Vector3(
+                initialRotation.x + rotationX,
+                initialRotation.y + rotationY,
+                initialRotation.z
+            );
+
+            transform.localRotation = Quaternion.Lerp(
+                transform.localRotation,
+                Quaternion.Euler(targetRotation),
+                Time.deltaTime * sensitivity
+            );
         }
     }
 
-    private System.Collections.IEnumerator ActivateMouseFollowAfterDelay()
+    private IEnumerator ActivateMouseFollowAfterDelay()
     {
         yield return new WaitForSeconds(delay);
         isFollowingMouse = true;
@@ -44,7 +53,7 @@ public class CameraMouseFollow : MonoBehaviour
 
     public void SetCameraFollowing(bool following)
     {
-        GetComponent<CameraMouseFollow>().enabled = false;
+        GetComponent<CameraMouseFollow>().enabled = following;
     }
 
     public void SetCameraMoving(bool moving)
