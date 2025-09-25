@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 103642176653305670}
   m_Layer: 0
   m_Name: Pillar Room
-  m_TagString: Untagged
+  m_TagString: Room
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 6

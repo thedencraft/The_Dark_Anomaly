@@ -1490,7 +1490,7 @@ GameObject:
   - component: {fileID: 3977078539791108846}
   m_Layer: 0
   m_Name: T-Junction Corridor
-  m_TagString: Untagged
+  m_TagString: Room
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 6

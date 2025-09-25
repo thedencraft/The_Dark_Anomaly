@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.AI.Navigation;
 using UnityEngine;
 
 /// <summary>
@@ -45,7 +46,7 @@ public class BackroomsGenerator : MonoBehaviour
         // Init seed
         if (useRandomSeed) seed = UnityEngine.Random.Range(int.MinValue, int.MaxValue);
         rng = new System.Random(seed);
-        Debug.Log("Backrooms seed: " + seed);
+        Debug.Log("seed: " + seed);
 
         // Decide escape room position once (deterministic)
         if (forcedEscapeRoomPos.HasValue)
@@ -121,6 +122,7 @@ public class BackroomsGenerator : MonoBehaviour
             }
         }
         foreach (var r in toRemove) activeRooms.Remove(r);
+        GetComponent<NavMeshSurface>().BuildNavMesh();
     }
 
     IEnumerator SpawnRoomAsync(Vector2Int coord)

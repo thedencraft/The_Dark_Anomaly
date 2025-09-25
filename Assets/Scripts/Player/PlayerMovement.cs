@@ -120,11 +120,15 @@ public class PlayerMovement : MonoBehaviour
 
     private void CreateSound(string _name)
     {
-        GameObject soundObject = SoundPool.Pool.Get();
-        soundObject.transform.position = transform.position;
-        soundObject.name = _name;
-        soundObject.GetComponent<SphereCollider>().radius = _speed / _walkSpeed * 2;
-        StartCoroutine(ReturnAfter(2.5f, soundObject));
+        if (SoundPool.leftObjectsToCreate > 0 || SoundPool.Pool.CountInactive > 0)
+        {
+            GameObject soundObject = SoundPool.Pool.Get();
+            soundObject.transform.position = transform.position;
+            soundObject.name = _name;
+            soundObject.GetComponent<SphereCollider>().radius = _speed / _walkSpeed * 2;
+            StartCoroutine(ReturnAfter(2.5f, soundObject));
+        }
+        Debug.Log("Sound Object Created Left: " + SoundPool.leftObjectsToCreate);
     }
 
 

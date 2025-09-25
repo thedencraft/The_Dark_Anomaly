@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1261851826374690620}
   m_Layer: 0
   m_Name: Exit Room
-  m_TagString: Untagged
+  m_TagString: Room
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 6

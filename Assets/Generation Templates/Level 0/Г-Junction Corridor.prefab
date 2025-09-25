@@ -1055,7 +1055,7 @@ GameObject:
   - component: {fileID: 5594629268888710139}
   m_Layer: 0
   m_Name: "\u0413-Junction Corridor"
-  m_TagString: Untagged
+  m_TagString: Room
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 6

@@ -10,6 +10,8 @@ public class ObjectPool : MonoBehaviour
 
     private IObjectPool<GameObject> m_Pool;
 
+    public int leftObjectsToCreate = 10;
+
     public IObjectPool<GameObject> Pool
     {
         get
@@ -25,6 +27,7 @@ public class ObjectPool : MonoBehaviour
                     defaultCapacity:5,
                     maxSize:maxPoolSize
                 );
+                
             }
         
             return m_Pool;//Якщо не пустий, то повертаємо існуючий
@@ -33,6 +36,7 @@ public class ObjectPool : MonoBehaviour
     //Створення
     public GameObject CreatePooledItem()
     {
+        leftObjectsToCreate--;
         GameObject go = Instantiate(prefab);
         go.SetActive(false);
         go.transform.parent = gameObject.transform;
@@ -51,6 +55,7 @@ public class ObjectPool : MonoBehaviour
     //Знищення
     public void OnDestroyPoolObject(GameObject system)
     {
+        leftObjectsToCreate++;
         Destroy(system.gameObject);
     }
 }

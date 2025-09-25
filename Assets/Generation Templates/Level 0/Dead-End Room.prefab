@@ -286,7 +286,7 @@ GameObject:
   - component: {fileID: 4709906869798949711}
   m_Layer: 0
   m_Name: Dead-End Room
-  m_TagString: Untagged
+  m_TagString: Room
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 6
