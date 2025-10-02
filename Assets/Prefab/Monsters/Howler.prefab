@@ -175,6 +175,7 @@ MonoBehaviour:
   agent: {fileID: 0}
   range: 4
   centrePoint: {fileID: 3885004641588914826}
+  delayBetweenMoves: 1
 --- !u!1 &6820837978707998658
 GameObject:
   m_ObjectHideFlags: 0
