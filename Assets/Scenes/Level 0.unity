@@ -119,63 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &191430037
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 581774831272543972, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_Name
-      value: Howler
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -400
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3885004641588914826, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
 --- !u!1 &413558660
 GameObject:
   m_ObjectHideFlags: 0
@@ -339,6 +282,10 @@ PrefabInstance:
     - target: {fileID: 1362837261841333493, guid: 72a50e451e2bd4b49966abe7a4b02976, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 1362837261841333493, guid: 72a50e451e2bd4b49966abe7a4b02976, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1395249126171435758, guid: 72a50e451e2bd4b49966abe7a4b02976, type: 3}
       propertyPath: SoundPool
@@ -882,6 +829,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SoundBoard
       objectReference: {fileID: 0}
+    - target: {fileID: 869026993138814254, guid: 8d6186458626cd54f85ff33a61e33bf2, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8492083062509534173, guid: 8d6186458626cd54f85ff33a61e33bf2, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.64013
@@ -938,4 +889,3 @@ SceneRoots:
   - {fileID: 1546202125}
   - {fileID: 1581198619}
   - {fileID: 3867832413302879192}
-  - {fileID: 191430037}
