@@ -26,7 +26,7 @@ public class GameStateCollector : MonoBehaviour
     private List<RoomData> CollectRooms()
     {
         List<RoomData> rooms = new List<RoomData>();
-        Room[] activeRooms = FindAnyObjectByType<Room>();
+        Room[] activeRooms = FindObjectsByType<Room>(FindObjectsSortMode.None);
         foreach (var room in activeRooms)
         {
             rooms.Add(new RoomData
