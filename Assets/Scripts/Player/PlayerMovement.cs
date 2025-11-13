@@ -1,6 +1,8 @@
+using Mirror;
 using UnityEngine;
-public class PlayerMovement : MonoBehaviour
+public class PlayerMovement : NetworkBehaviour
 {
+    public Transform orientation;
     [Header("Movement")]
     public float _walkSpeed, _runSpeed, _crouchSpeed;
    private float _speed;
@@ -33,15 +35,24 @@ public class PlayerMovement : MonoBehaviour
    
     void Start()
     {
+        if(!isLocalPlayer) return;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
         _canJump = true;
         _rigidbody = GetComponent<Rigidbody>();
         _rigidbody.freezeRotation = true;
         _playerInfo = GetComponent<PlayerInfo>();
         SoundPool = GameObject.FindGameObjectWithTag("SoundPool").GetComponent<ObjectPool>();
+        Camera.main.GetComponent<PlayerCamera>()._orientation = orientation;
+        Camera.main.GetComponent<MoveCamera>()._cameraPosition = transform.GetChild(2).transform;
+        Camera.main.GetComponent<PlayerCamera>()._active = true;
     }
 
     private void Update()
     {
+        if(!isLocalPlayer) return;
+        
+        
         //Ground check
         _isGrounded = Physics.CheckSphere(_groundCheck.position, _groundDistance, _groundLayer); 
         

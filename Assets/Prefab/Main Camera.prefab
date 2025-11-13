@@ -390,7 +390,7 @@ MonoBehaviour:
   _sensX: 800
   _sensY: -400
   _orientation: {fileID: 0}
-  _active: 1
+  _active: 0
 --- !u!114 &6651091856510567099
 MonoBehaviour:
   m_ObjectHideFlags: 0

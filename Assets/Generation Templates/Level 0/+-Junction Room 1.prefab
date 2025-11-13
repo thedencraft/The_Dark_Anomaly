@@ -2103,6 +2103,7 @@ GameObject:
   - component: {fileID: 866773344628849447}
   - component: {fileID: 8454503803986912943}
   - component: {fileID: 1265197183086768058}
+  - component: {fileID: -7031651575640562565}
   m_Layer: 0
   m_Name: +-Junction Room 1
   m_TagString: Room
@@ -2377,6 +2378,23 @@ MonoBehaviour:
   - {fileID: 2800000, guid: cc1403934598cb841b79b3118ad3a891, type: 2}
   - {fileID: 2800000, guid: 03caad8650d330e489b4333cb4778345, type: 2}
   texturesShadow: []
+--- !u!114 &-7031651575640562565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7383315777683222501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mirror::Mirror.NetworkIdentity
+  sceneId: 0
+  _assetId: 1394005020
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0
 --- !u!1 &7792580911573859735
 GameObject:
   m_ObjectHideFlags: 0

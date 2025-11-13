@@ -28,6 +28,7 @@ public class PlayerInfo : MonoBehaviour
     [SerializeField] Volume volume;
     public Vignette vignette;
     public ColorAdjustments colorAdjustments;
+    public MotionBlur motionBlur;
 
     private void Start()
     {
@@ -40,6 +41,10 @@ public class PlayerInfo : MonoBehaviour
         if (volume.profile.TryGet(out colorAdjustments))
         {
             colorAdjustments.active = true; // Make sure it's enabled
+        }
+        if (volume.profile.TryGet(out motionBlur))
+        {
+            motionBlur.active = true; // Make sure it's enabled
         }
     }
 
@@ -131,6 +136,7 @@ public class PlayerInfo : MonoBehaviour
     public void SanityUpdate()
     {
         colorAdjustments.saturation.value = -100f + sanity - 5;
+        motionBlur.intensity.value = 0.5f + sanity/5;
     }
 
     public void SwapInventory()

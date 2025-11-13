@@ -266,6 +266,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: be7df9ba4a42dfe48a028d89ee586d5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  orientation: {fileID: 8197566782505988365}
   _walkSpeed: 4
   _runSpeed: 10
   _crouchSpeed: 2
@@ -320,6 +324,7 @@ MonoBehaviour:
   volume: {fileID: 0}
   vignette: {fileID: 0}
   colorAdjustments: {fileID: 0}
+  motionBlur: {fileID: 0}
 --- !u!114 &4627535869200665595
 MonoBehaviour:
   m_ObjectHideFlags: 0

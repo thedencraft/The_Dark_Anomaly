@@ -2,11 +2,16 @@ using UnityEngine;
 
 public class MoveCamera : MonoBehaviour
 {
-    [SerializeField] Transform _cameraPosition;
-    void Start()
+    public Transform _cameraPosition;
+    void Update()
     {
-        _cameraPosition = GameObject.FindGameObjectWithTag("Player").transform.GetChild(2).transform;
-        transform.position = _cameraPosition.position;
-        transform.parent = _cameraPosition;
+        if (_cameraPosition != null)
+        {
+            if(transform.position != _cameraPosition.position || transform.parent != _cameraPosition)
+            {
+                transform.position = _cameraPosition.position;
+                transform.parent = _cameraPosition;
+            }
+        }
     }
 }

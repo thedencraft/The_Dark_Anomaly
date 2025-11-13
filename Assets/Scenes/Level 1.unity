@@ -198,6 +198,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8748b82b21ef9ca478265f2d7c9d418a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
   normalRoomPrefabs:
   - {fileID: 2884398049126690543, guid: 55b2bd3756065054e9098fa1e9a5bf7a, type: 3}
   - {fileID: 4569424753350271228, guid: 1a9d7b1ccd7eed649bbe7df7081a66f9, type: 3}
@@ -209,7 +212,6 @@ MonoBehaviour:
   - {fileID: 7316861783457511239, guid: a81f3fc0d2d4fa04e841ae299913211b, type: 3}
   - {fileID: 4118946876849698299, guid: 82f01d19fb85fba4cb22ef79b48060fe, type: 3}
   escapeRoomPrefab: {fileID: 1014248971147061659, guid: c747ee41dcb6d774ea76c0073a911457, type: 3}
-  players: []
   viewRadius: 5
   poolSize: 400
   roomSize: 13
@@ -271,6 +273,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3621338019911705983, guid: 72a50e451e2bd4b49966abe7a4b02976, type: 3}
+      propertyPath: sceneId
+      value: 1103790219
+      objectReference: {fileID: 0}
     - target: {fileID: 1362837261841333493, guid: 72a50e451e2bd4b49966abe7a4b02976, type: 3}
       propertyPath: m_Name
       value: Player
