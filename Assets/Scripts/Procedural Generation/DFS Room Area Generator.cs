@@ -13,6 +13,7 @@ public class DFSRoomAreaGenerator : MonoBehaviour
     public int areaSize = 100;
     public int maxDepth = 12;
     public Transform generationCenter;
+    public int seed;
 
     private HashSet<Vector2Int> visitedPositions = new HashSet<Vector2Int>();
     private int roomsPlaced = 0;

@@ -12,7 +12,7 @@ public class SaveManager : MonoBehaviour
         Debug.Log("Гра збережена у " + savePath);
     }
 
-    public GameData LoadGame()
+    public GameData LoadGame(GameObject player)
     {
         if (!File.Exists(savePath))
         {
@@ -23,6 +23,10 @@ public class SaveManager : MonoBehaviour
         string json = File.ReadAllText(savePath);
         GameData data = JsonUtility.FromJson<GameData>(json);
         Debug.Log("Гру завантажено");
+
+        player.transform.position = data.playerPosition.ToVector3();
+        player.transform.rotation = data.playerRotation.ToQuaternion();
+
         return data;
     }
 }

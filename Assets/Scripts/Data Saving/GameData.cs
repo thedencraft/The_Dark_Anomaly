@@ -5,8 +5,9 @@ using System.Collections.Generic;
 public class GameData
 {
     public int currentLevel;
-    public List<RoomData> rooms = new List<RoomData>();
+    public int seed;
     public SerializableVector3 playerPosition;
+    public SerializableQuaternion playerRotation;
     public List<ItemData> inventory = new List<ItemData>();
     public List<MonsterData> monsters = new List<MonsterData>();
 }

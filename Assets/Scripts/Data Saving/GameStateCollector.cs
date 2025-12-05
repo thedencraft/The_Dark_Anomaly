@@ -5,37 +5,25 @@ public class GameStateCollector : MonoBehaviour
 {
     public GameObject player;
     public SaveManager saveManager;
+    public DFSRoomAreaGenerator roomAreaGenerator;
 
     public void CollectAndSave()
     {
         GameData data = new GameData();
         data.currentLevel = GetCurrentLevel();
+        data.seed = roomAreaGenerator.seed;
         data.playerPosition = new SerializableVector3(player.transform.position);
-        data.rooms = CollectRooms();
+        data.playerRotation = new SerializableQuaternion(player.transform.rotation);
         data.inventory = CollectInventory();
         data.monsters = CollectMonsters();
 
         saveManager.SaveGame(data);
+        saveManager.LoadGame(player);
     }
 
     private int GetCurrentLevel()
     {
         return 1; // Замінити на реальне значення
-    }
-
-    private List<RoomData> CollectRooms()
-    {
-        List<RoomData> rooms = new List<RoomData>();
-        Room[] activeRooms = FindObjectsByType<Room>(FindObjectsSortMode.None);
-        foreach (var room in activeRooms)
-        {
-            rooms.Add(new RoomData
-            {
-                roomID = room.name,
-                position = new SerializableVector3(room.transform.position)
-            });
-        }
-        return rooms;
     }
 
     private List<ItemData> CollectInventory()
