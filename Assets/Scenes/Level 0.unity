@@ -177,7 +177,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 870063850}
-  - component: {fileID: 870063849}
+  - component: {fileID: 870063853}
   - component: {fileID: 870063851}
   - component: {fileID: 870063852}
   m_Layer: 0
@@ -187,46 +187,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &870063849
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 870063848}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8748b82b21ef9ca478265f2d7c9d418a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  syncDirection: 0
-  syncMode: 0
-  syncInterval: 0
-  normalRoomPrefabs:
-  - {fileID: 7383315777683222501, guid: 649bc95016af34c448d09f31fde31239, type: 3}
-  - {fileID: 7383315777683222501, guid: 55fb51f33f7f71540b098a0b9bb3337c, type: 3}
-  - {fileID: 7383315777683222501, guid: 50348d743fcfafa41908e2465617c2ed, type: 3}
-  - {fileID: 7383315777683222501, guid: 8dd94caba3a6af24a8d3f5b0a1cae4d5, type: 3}
-  - {fileID: 3982839668995238891, guid: b2ac81ea03426824782d9835a161d2f9, type: 3}
-  - {fileID: 4055678293344168800, guid: 6796ddb2d17b89f44b1195f3c4843377, type: 3}
-  - {fileID: 1229311947323086867, guid: 60752075faaf86c4f8a2e360e4aedd16, type: 3}
-  - {fileID: 1229311947323086867, guid: e423105830099bd40b57d8a7ae992e19, type: 3}
-  - {fileID: 975883917444668591, guid: 1f945c25091951b4cb0e36e78d48bbf3, type: 3}
-  - {fileID: 975883917444668591, guid: 6fa396c8f0f474541887bc9703132826, type: 3}
-  - {fileID: 3784759049597349287, guid: 8c516b334012735468156a7cccc24317, type: 3}
-  - {fileID: 1229311947323086867, guid: 24d879c6af5c3db4d969394bebfcfd56, type: 3}
-  - {fileID: 5252724708315521274, guid: 9f786f4aa972e054b931e1d0ad3d7566, type: 3}
-  - {fileID: 5768546916434603361, guid: a479c18456effb74c990a677bfce4ea0, type: 3}
-  - {fileID: 776976765643295364, guid: a2e880a055d02254e88606a623366886, type: 3}
-  - {fileID: 776976765643295364, guid: b972bebdd0c86154087bd31047ea5426, type: 3}
-  - {fileID: 5731071848949864611, guid: 629314570af737b4583f73725a6e0d1a, type: 3}
-  escapeRoomPrefab: {fileID: 975883917444668591, guid: a87960abf11816548a1229ee9b6fa7ec, type: 3}
-  viewRadius: 5
-  poolSize: 400
-  roomSize: 13
-  seed: 0
-  useRandomSeed: 1
-  escapeRoomDistance: 50
 --- !u!4 &870063850
 Transform:
   m_ObjectHideFlags: 0
@@ -291,6 +251,60 @@ MonoBehaviour:
   serverOnly: 0
   visibility: 0
   hasSpawned: 0
+--- !u!114 &870063853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 870063848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0472a845986299948bca2431688eabb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackroomsGEeerator
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  normalRoomPrefabs:
+  - {fileID: 7383315777683222501, guid: 649bc95016af34c448d09f31fde31239, type: 3}
+  - {fileID: 7383315777683222501, guid: 55fb51f33f7f71540b098a0b9bb3337c, type: 3}
+  - {fileID: 7383315777683222501, guid: 50348d743fcfafa41908e2465617c2ed, type: 3}
+  - {fileID: 7383315777683222501, guid: 8dd94caba3a6af24a8d3f5b0a1cae4d5, type: 3}
+  - {fileID: 3982839668995238891, guid: b2ac81ea03426824782d9835a161d2f9, type: 3}
+  - {fileID: 4055678293344168800, guid: 6796ddb2d17b89f44b1195f3c4843377, type: 3}
+  - {fileID: 1229311947323086867, guid: 60752075faaf86c4f8a2e360e4aedd16, type: 3}
+  - {fileID: 1229311947323086867, guid: e423105830099bd40b57d8a7ae992e19, type: 3}
+  - {fileID: 975883917444668591, guid: 1f945c25091951b4cb0e36e78d48bbf3, type: 3}
+  - {fileID: 975883917444668591, guid: 6fa396c8f0f474541887bc9703132826, type: 3}
+  - {fileID: 3784759049597349287, guid: 8c516b334012735468156a7cccc24317, type: 3}
+  - {fileID: 1229311947323086867, guid: 24d879c6af5c3db4d969394bebfcfd56, type: 3}
+  - {fileID: 5252724708315521274, guid: 9f786f4aa972e054b931e1d0ad3d7566, type: 3}
+  - {fileID: 5768546916434603361, guid: a479c18456effb74c990a677bfce4ea0, type: 3}
+  - {fileID: 776976765643295364, guid: a2e880a055d02254e88606a623366886, type: 3}
+  - {fileID: 776976765643295364, guid: b972bebdd0c86154087bd31047ea5426, type: 3}
+  - {fileID: 5731071848949864611, guid: 629314570af737b4583f73725a6e0d1a, type: 3}
+  escapeRoomPrefab: {fileID: 975883917444668591, guid: a87960abf11816548a1229ee9b6fa7ec, type: 3}
+  itemPrefabs:
+  - {fileID: 7921838034967080955, guid: a8244380e4a58744d940da4fe206dc61, type: 3}
+  - {fileID: 5632377654545983337, guid: 93c7c1c3ea9e2f444a6d0bd0d5bc9477, type: 3}
+  - {fileID: 5632377654545983337, guid: db5c34fa84efd664b8dd0cb874e452f1, type: 3}
+  - {fileID: 9156127910848653734, guid: e30091ae77c38c2409dbb1834ddd5de9, type: 3}
+  - {fileID: 4046759641787960988, guid: 31e9427ef82ccca4bb33f4ef897dfe38, type: 3}
+  - {fileID: 913476182236129838, guid: de608cef201b5f742afe5865ef09225a, type: 3}
+  - {fileID: 1471214079863394922, guid: 826eb83d60df61945920c02940c0e6ee, type: 3}
+  - {fileID: 5632377654545983337, guid: 9ddeacbe233f2b6469bd6e0f0d00f93c, type: 3}
+  - {fileID: 4233039776274321028, guid: 843de577164dfb44ab533d8eb72b1b95, type: 3}
+  itemChancePercent: 10
+  monsterPrefab: {fileID: 581774831272543972, guid: 93b15e09c24dbbd40b178f71c250e0b6, type: 3}
+  viewRadius: 5
+  poolSize: 400
+  roomSize: 13
+  seed: 0
+  useRandomSeed: 1
+  escapeRoomDistance: 50
+  monsterMinDistance: 20
+  monsterMaxDistance: 80
 --- !u!1 &935519873
 GameObject:
   m_ObjectHideFlags: 0
@@ -587,6 +601,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Camera
       objectReference: {fileID: 0}
+    - target: {fileID: 9119730927912943140, guid: 2810e06d3cd47d849adcb14e692cea2c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -652,6 +670,10 @@ PrefabInstance:
     - target: {fileID: 869026993138814254, guid: 8d6186458626cd54f85ff33a61e33bf2, type: 3}
       propertyPath: m_Name
       value: SoundBoard
+      objectReference: {fileID: 0}
+    - target: {fileID: 869026993138814254, guid: 8d6186458626cd54f85ff33a61e33bf2, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8492083062509534173, guid: 8d6186458626cd54f85ff33a61e33bf2, type: 3}
       propertyPath: m_LocalPosition.x
