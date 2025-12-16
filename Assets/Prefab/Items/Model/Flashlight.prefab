@@ -574,6 +574,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6415ea45dab48c547bdb327dbf39fee0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5078570234952258148}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6415ea45dab48c547bdb327dbf39fee0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7341527580596586521}
   m_SourcePrefab: {fileID: 100100000, guid: 6415ea45dab48c547bdb327dbf39fee0, type: 3}
 --- !u!4 &569284325309591700 stripped
 Transform:
@@ -662,3 +665,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemData: {fileID: 11400000, guid: f107392cf9912404e913e04914320d06, type: 2}
+--- !u!114 &7341527580596586521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 913476182236129838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mirror::Mirror.NetworkIdentity
+  sceneId: 0
+  _assetId: 3194903345
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0

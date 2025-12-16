@@ -37,15 +37,15 @@ MonoBehaviour:
   m_LightingScenarios:
   - Default
   cellDescs:
-    m_Keys: 0000000002000000
+    m_Keys: 000000000300000004000000
     m_Values:
     - position: {x: -1, y: -1, z: 0}
       index: 0
-      probeCount: 3008
+      probeCount: 3136
       minSubdiv: 0
       indexChunkCount: 91
       shChunkCount: 1
-      bricksCount: 47
+      bricksCount: 49
       indirectionEntryInfo:
       - positionInBricks: {x: -27, y: -27, z: 0}
         minSubdiv: 0
@@ -54,12 +54,12 @@ MonoBehaviour:
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: -1, y: 0, z: 0}
-      index: 2
-      probeCount: 5312
+      index: 3
+      probeCount: 15296
       minSubdiv: 0
       indexChunkCount: 91
-      shChunkCount: 1
-      bricksCount: 83
+      shChunkCount: 2
+      bricksCount: 239
       indirectionEntryInfo:
       - positionInBricks: {x: -27, y: 0, z: 0}
         minSubdiv: 0
@@ -67,36 +67,54 @@ MonoBehaviour:
         maxBrickPosPlusOne: {x: 28, y: 28, z: 28}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
+    - position: {x: 0, y: 0, z: 0}
+      index: 4
+      probeCount: 1472
+      minSubdiv: 0
+      indexChunkCount: 91
+      shChunkCount: 1
+      bricksCount: 23
+      indirectionEntryInfo:
+      - positionInBricks: {x: 0, y: 0, z: 0}
+        minSubdiv: 0
+        minBrickPos: {x: 0, y: 0, z: 0}
+        maxBrickPosPlusOne: {x: 28, y: 28, z: 28}
+        hasMinMax: 1
+        hasOnlyBiggerBricks: 0
   m_SerializedPerSceneCellList:
   - sceneGUID: 5846a37d63a1d954180dd23fe53c53b0
-    cellList: 0000000002000000
+    cellList: 000000000300000004000000
   cellSharedDataAsset:
     m_AssetGUID: 0191751da75ace74b92c7f5d4eb7a8a1
     m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\0191751da75ace74b92c7f5d4eb7a8a1.bytes
     m_ElementSize: 8192
     m_StreamableCellDescs:
-      m_Keys: 0000000002000000
+      m_Keys: 000000000300000004000000
       m_Values:
       - offset: 0
         elementCount: 1
       - offset: 8192
+        elementCount: 2
+      - offset: 24576
         elementCount: 1
     m_Asset: {fileID: 4900000, guid: 0191751da75ace74b92c7f5d4eb7a8a1, type: 3}
   scenarios:
     m_Keys:
     - Default
     m_Values:
-    - sceneHash: -866977568
+    - sceneHash: 847435941
       cellDataAsset:
         m_AssetGUID: 071edd4041a13314f8c9a50efcae361e
         m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\071edd4041a13314f8c9a50efcae361e.bytes
         m_ElementSize: 131072
         m_StreamableCellDescs:
-          m_Keys: 0000000002000000
+          m_Keys: 000000000300000004000000
           m_Values:
           - offset: 0
             elementCount: 1
           - offset: 131072
+            elementCount: 2
+          - offset: 393216
             elementCount: 1
         m_Asset: {fileID: 4900000, guid: 071edd4041a13314f8c9a50efcae361e, type: 3}
       cellOptionalDataAsset:
@@ -104,11 +122,13 @@ MonoBehaviour:
         m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\fc7c96c26e7c30d4684471689047149e.bytes
         m_ElementSize: 131072
         m_StreamableCellDescs:
-          m_Keys: 0000000002000000
+          m_Keys: 000000000300000004000000
           m_Values:
           - offset: 0
             elementCount: 1
           - offset: 131072
+            elementCount: 2
+          - offset: 393216
             elementCount: 1
         m_Asset: {fileID: 4900000, guid: fc7c96c26e7c30d4684471689047149e, type: 3}
       cellProbeOcclusionDataAsset:
@@ -116,11 +136,13 @@ MonoBehaviour:
         m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\5fe62d0ad8eddbb43a04e7095c238505.bytes
         m_ElementSize: 32768
         m_StreamableCellDescs:
-          m_Keys: 0000000002000000
+          m_Keys: 000000000300000004000000
           m_Values:
           - offset: 0
             elementCount: 1
           - offset: 32768
+            elementCount: 2
+          - offset: 98304
             elementCount: 1
         m_Asset: {fileID: 4900000, guid: 5fe62d0ad8eddbb43a04e7095c238505, type: 3}
   cellBricksDataAsset:
@@ -128,31 +150,35 @@ MonoBehaviour:
     m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\80f48e1a8aa5d0940a43a250057de793.bytes
     m_ElementSize: 16
     m_StreamableCellDescs:
-      m_Keys: 0000000002000000
+      m_Keys: 000000000300000004000000
       m_Values:
       - offset: 0
-        elementCount: 47
-      - offset: 752
-        elementCount: 83
+        elementCount: 49
+      - offset: 784
+        elementCount: 239
+      - offset: 4608
+        elementCount: 23
     m_Asset: {fileID: 4900000, guid: 80f48e1a8aa5d0940a43a250057de793, type: 3}
   cellSupportDataAsset:
     m_AssetGUID: 135afd8d0b095d242b3b7d01d748ed8f
     m_StreamableAssetPath: APVStreamingAssets\38716de837e22ce4383329ba087bd3c9\135afd8d0b095d242b3b7d01d748ed8f.bytes
     m_ElementSize: 262144
     m_StreamableCellDescs:
-      m_Keys: 0000000002000000
+      m_Keys: 000000000300000004000000
       m_Values:
       - offset: 0
         elementCount: 1
       - offset: 262144
+        elementCount: 2
+      - offset: 786432
         elementCount: 1
     m_Asset: {fileID: 4900000, guid: 135afd8d0b095d242b3b7d01d748ed8f, type: 3}
   chunkSizeInBricks: 128
-  maxCellPosition: {x: 0, y: 1, z: 1}
+  maxCellPosition: {x: 1, y: 1, z: 1}
   minCellPosition: {x: -1, y: -1, z: 0}
   globalBounds:
-    m_Center: {x: -40.5, y: 0, z: 40.5}
-    m_Extent: {x: 40.5, y: 81, z: 40.5}
+    m_Center: {x: 0, y: 0, z: 40.5}
+    m_Extent: {x: 81, y: 81, z: 40.5}
   bakedSimplificationLevels: 3
   bakedMinDistanceBetweenProbes: 1
   bakedProbeOcclusion: 1
@@ -165,7 +191,7 @@ MonoBehaviour:
     y: 0
     z: 0
     w: 0
-  maxSHChunkCount: 1
+  maxSHChunkCount: 2
   L0ChunkSize: 65536
   L1ChunkSize: 32768
   L2TextureChunkSize: 32768
@@ -205,5 +231,5 @@ MonoBehaviour:
     - hasProbeVolume: 1
       bakeScene: 1
       bounds:
-        m_Center: {x: -40.5, y: 0, z: 40.5}
-        m_Extent: {x: 40.5, y: 81, z: 40.5}
+        m_Center: {x: 0, y: 0, z: 40.5}
+        m_Extent: {x: 81, y: 81, z: 40.5}
