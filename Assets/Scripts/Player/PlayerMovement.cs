@@ -32,9 +32,10 @@ public class PlayerMovement : NetworkBehaviour
    public LayerMask groundLayer;
    public bool isGrounded;
    bool wasGrounded;
-   
 
-   [Header("Effects")]
+
+   [Header("Effects")] 
+   [SerializeField] private GameObject Model;
    [Header("Camera Effects")]
    [SerializeField] Transform cameraBob;
 
@@ -72,8 +73,13 @@ public class PlayerMovement : NetworkBehaviour
    
     void Start()
     {
-        if(!isLocalPlayer) return;
+        if(!isLocalPlayer)
+        {
+            Model.SetActive(true);
+            return;
+        }
         
+        Model.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         
