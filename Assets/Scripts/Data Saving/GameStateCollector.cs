@@ -5,7 +5,7 @@ public class GameStateCollector : MonoBehaviour
 {
     public GameObject player;
     public SaveManager saveManager;
-    public DFSRoomAreaGenerator roomAreaGenerator;
+    public BackroomsGenerator roomAreaGenerator;
 
     public void CollectAndSave()
     {
@@ -23,7 +23,7 @@ public class GameStateCollector : MonoBehaviour
 
     private int GetCurrentLevel()
     {
-        return 1; // Замінити на реальне значення
+        return 1; // пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
     }
 
     private List<ItemData> CollectInventory()
